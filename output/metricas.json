@@ -77,6 +77,11 @@
     131,
     5,
     1
+   ],
+   "2026-11-29T15:00": [
+    131,
+    5,
+    1
    ]
   },
   "analytics": {
@@ -166,12 +171,17 @@
     96,
     4,
     0
+   ],
+   "2026-11-29T15:00": [
+    96,
+    4,
+    0
    ]
   },
   "analytics": {
-   "views": 95,
-   "retencao_pct": 34.15,
-   "dur_media_s": 61,
+   "views": 96,
+   "retencao_pct": 33.81,
+   "dur_media_s": 60,
    "compart": 0,
    "inscritos": 0
   }
@@ -247,6 +257,11 @@
     0
    ],
    "2026-11-28T15:00": [
+    64,
+    3,
+    0
+   ],
+   "2026-11-29T15:00": [
     64,
     3,
     0
@@ -339,12 +354,17 @@
     116,
     12,
     2
+   ],
+   "2026-11-29T15:00": [
+    116,
+    12,
+    2
    ]
   },
   "analytics": {
-   "views": 112,
-   "retencao_pct": 48.12,
-   "dur_media_s": 80,
+   "views": 116,
+   "retencao_pct": 49.17,
+   "dur_media_s": 82,
    "compart": 0,
    "inscritos": 1
   }
@@ -423,11 +443,16 @@
     34,
     1,
     0
+   ],
+   "2026-11-29T15:00": [
+    34,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 32,
-   "retencao_pct": 86.89,
+   "views": 33,
+   "retencao_pct": 86.4,
    "dur_media_s": 8,
    "compart": 0,
    "inscritos": 0
@@ -507,10 +532,15 @@
     40,
     1,
     0
+   ],
+   "2026-11-29T15:00": [
+    40,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 39,
+   "views": 40,
    "retencao_pct": 93.14,
    "dur_media_s": 9,
    "compart": 0,
@@ -591,11 +621,16 @@
     58,
     3,
     0
+   ],
+   "2026-11-29T15:00": [
+    58,
+    3,
+    0
    ]
   },
   "analytics": {
-   "views": 55,
-   "retencao_pct": 111.79,
+   "views": 58,
+   "retencao_pct": 111.64,
    "dur_media_s": 10,
    "compart": 0,
    "inscritos": 0
@@ -667,12 +702,17 @@
     29,
     2,
     1
+   ],
+   "2026-11-29T15:00": [
+    29,
+    2,
+    1
    ]
   },
   "analytics": {
-   "views": 23,
-   "retencao_pct": 124.32,
-   "dur_media_s": 9,
+   "views": 29,
+   "retencao_pct": 157.73,
+   "dur_media_s": 12,
    "compart": 0,
    "inscritos": 0
   }
@@ -733,7 +773,19 @@
     103,
     0,
     0
+   ],
+   "2026-11-29T15:00": [
+    103,
+    0,
+    0
    ]
+  },
+  "analytics": {
+   "views": 102,
+   "retencao_pct": 141.44,
+   "dur_media_s": 11,
+   "compart": 0,
+   "inscritos": 1
   }
  },
  "eteNadRkfP8": {
@@ -780,6 +832,11 @@
   "snaps": {
    "2026-11-28T15:00": [
     0,
+    0,
+    0
+   ],
+   "2026-11-29T15:00": [
+    3,
     0,
     0
    ]
@@ -829,7 +886,14 @@
    "#primeiroamor",
    "#shorts"
   ],
-  "live_at": "2026-11-29T12:00:00-03:00"
+  "live_at": "2026-11-29T12:00:00-03:00",
+  "snaps": {
+   "2026-11-29T15:00": [
+    0,
+    0,
+    0
+   ]
+  }
  },
  "NbQhDVhlZ3c": {
   "ep": "ep05",
@@ -1008,19 +1072,19 @@
   "origem": [
    [
     "SHORTS",
-    416
+    512
    ],
    [
     "YT_SEARCH",
-    75
+    81
    ],
    [
     "YT_CHANNEL",
-    48
+    62
    ],
    [
     "SUBSCRIBER",
-    6
+    8
    ],
    [
     "NOTIFICATION",
@@ -1073,6 +1137,10 @@
     1
    ],
    [
+    "novela amor valente",
+    1
+   ],
+   [
     "novela da fruta",
     1
    ],
@@ -1081,7 +1149,7 @@
     1
    ]
   ],
-  "atualizado": "2026-11-28"
+  "atualizado": "2026-11-29"
  },
  "Nncd0JovDIM": {
   "ep": "ep06",
@@ -1208,5 +1276,52 @@
    "#shorts"
   ],
   "live_at": "2026-12-12T12:00:00-03:00"
+ },
+ "mTt2JIiH9nA": {
+  "ep": "ep06",
+  "kind": "episodio",
+  "tagset": "frutas",
+  "title": "Ep. 6 — O Bilhete na Mesa 💌 #dorama #novela",
+  "tags": [
+   "audiobook",
+   "bilhete",
+   "carta de despedida",
+   "crush",
+   "declaracao",
+   "dorama",
+   "dorama brasileiro",
+   "dorama da deep web",
+   "doramas",
+   "doramas de frutas",
+   "frutinovela",
+   "historia narrada",
+   "kdrama",
+   "novela",
+   "novela das frutas",
+   "novela de frutas",
+   "novelas de frutas",
+   "olhos verdes",
+   "periferia de sao paulo",
+   "primeiro amor",
+   "romance",
+   "shorts",
+   "timidez",
+   "web novela"
+  ],
+  "hashtags": [
+   "#crush",
+   "#declaracao",
+   "#dorama",
+   "#doramasbrasil",
+   "#historianarrada",
+   "#kdrama",
+   "#novela",
+   "#novelasdasfrutas",
+   "#novelasdefrutas",
+   "#olhosverdes",
+   "#primeiroamor",
+   "#shorts"
+  ],
+  "live_at": "2026-12-13T12:00:00-03:00"
  }
 }
