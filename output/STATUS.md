@@ -1,9 +1,9 @@
-# Andamento do Dorama — 30/11/2026 15:00
+# Andamento do Dorama — 01/12/2026 16:54
 
 | Ep | Título | Roteiro | Imagens | Voz + vídeo | Aprovado | Data | Já saiu |
 |---|---|---|---|---|---|---|---|
-| ep01 | O Garoto do Fundo da Sala e os Olhos Verdes | ✅ | ✅ | ✅ | ✅ | — | YouTube, Instagram |
-| ep02 | O Perfume das Frutas e a Madrugada Gelada | ✅ | ✅ | ✅ | ✅ | 2026-11-15 | YouTube, Instagram |
+| ep01 | O Garoto do Fundo da Sala e os Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-11-08 | YouTube |
+| ep02 | O Perfume das Frutas e a Madrugada Gelada | ✅ | ✅ | ✅ | ✅ | 2026-11-15 | YouTube |
 | ep03 | Vinte Folhas de Sulfite e Uma Bicicleta | ✅ | ✅ | ✅ | ✅ | 2026-11-22 | YouTube |
 | ep04 | O Caos Antes da Chegada e o Impacto dos Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-11-29 | YouTube |
 | ep05 | Ensaios no Espelho, o Quase Beijo e a Casa Vazia | ✅ | ✅ | ✅ | ✅ | 2026-12-06 | YouTube |
@@ -22,8 +22,8 @@
 
 ## Voz (ElevenLabs)
 
-- Limite mensal do Dorama: 27000 de 27000 usados em 11/2026 → 0 livres
-- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 7328
+- Limite mensal do Dorama: 2846 de 27000 usados em 12/2026 → 24154 livres
+- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 4142
 - ep15: precisa ~6104 (com folga de 30%) → esperando crédito
 - ep16: precisa ~4764 (com folga de 30%) → esperando crédito
 - ep17: precisa ~4226 (com folga de 30%) → esperando crédito
