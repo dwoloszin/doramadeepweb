@@ -50,7 +50,7 @@ def yt_publish(ep: dict, t: dict) -> dict:
     title += " #shorts"
     desc = (t.get("caption") or "").strip()
     desc += ("\n\n▶ O episódio completo estreia no domingo, 12h, aqui no canal."
-             "\n📸 Instagram: https://www.instagram.com/doramadadeepweb/ · 🎵 TikTok: https://www.tiktok.com/@doramamagico")
+             "\n📸 Instagram: https://www.instagram.com/doramamagico/ · 🎵 TikTok: https://www.tiktok.com/@doramamagico")
     tags = list((ep.get("publish") or {}).get("tags", []))[:15] + ["spoiler", "teaser", "proximo episodio"]
     return {"title": title, "description": desc, "tags": tags}
 

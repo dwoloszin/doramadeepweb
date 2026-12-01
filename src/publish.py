@@ -158,7 +158,7 @@ def _ig_token() -> str:
         except Exception:  # noqa: BLE001
             pass
     if not tok:
-        raise RuntimeError("INSTAGRAM_ACCESS_TOKEN ausente no .env (token do @doramadadeepweb)")
+        raise RuntimeError("INSTAGRAM_ACCESS_TOKEN ausente no .env (token do @doramamagico)")
     if tok.startswith("IG") and time.time() - at > 30 * 86400:  # token EAA de sistema nao expira
         try:
             r = requests.get("https://graph.instagram.com/refresh_access_token",

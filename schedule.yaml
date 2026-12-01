@@ -19,6 +19,7 @@ teasers:              # dias ANTES do domingo do episodio
   t3: 1               # sabado
 
 episodes:
+  ep01: 2026-11-08   # ja estava no ar; entra so p/ republicar no Instagram novo (@doramamagico)
   ep02: 2026-11-15
   ep03: 2026-11-22
   ep04: 2026-11-29

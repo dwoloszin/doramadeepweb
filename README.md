@@ -187,14 +187,14 @@ Para publicar, três condições precisam valer ao mesmo tempo:
 2. o episódio aprovado (`approve`);
 3. a flag `--yes`.
 
-Contas da série: YouTube **doramadadeepweb@gmail.com** e Instagram **@doramadadeepweb**.
+Contas da série: YouTube **doramadadeepweb@gmail.com** e Instagram **@doramamagico** (a antiga @doramadadeepweb foi bloqueada em nov/2026).
 
 - **YouTube**: o `client_secret.json` é o mesmo app OAuth do Bem na Mosca. Quem
   decide o canal é o login: `python main.py check` abre o navegador. Entre com
   doramadadeepweb@gmail.com e grave o `channel_id` mostrado em `config.yaml`.
   O token fica em `token.json`.
 - **Instagram**: app **próprio** da Meta ("Dorama da Deep Web", separado do Bem na Mosca). O
-  `INSTAGRAM_ACCESS_TOKEN` é **do @doramadadeepweb** e se renova sozinho a cada
+  `INSTAGRAM_ACCESS_TOKEN` é **do @doramamagico** (usuário do sistema do Portfólio Empresarial + `INSTAGRAM_USER_ID`) e se renova sozinho a cada
   30 dias (`output/instagram_token.json`). O `DB_ARCHIVE_GITHUB_TOKEN` hospeda o
   arquivo num repositório público temporário enquanto o Instagram o baixa.
 - **Trava de conta**: o `publish` confere o canal (`youtube.channel_id`) e o
