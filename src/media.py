@@ -77,6 +77,47 @@ def push(ep_id: str, light: bool = False) -> None:
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+def push_tts(ep_id: str) -> None:
+    """Guarda na release o cache de voz (output/epNN/_work/tts -> tts.zip): voz paga nunca se perde."""
+    src = ROOT / "output" / ep_id / "_work" / "tts"
+    if not (src.exists() and any(src.glob("11_*.mp3"))):
+        return
+    tmp = Path(tempfile.mkdtemp(prefix="tts_"))
+    try:
+        z = tmp / "tts.zip"
+        with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
+            for f in sorted(src.rglob("*")):
+                if f.is_file():
+                    zf.write(f, f.relative_to(src).as_posix())
+        if not exists(ep_id):
+            _gh("release", "create", tag(ep_id), "--title", f"Mídia {ep_id}",
+                "--notes", f"Vídeo, áudio, frames, carrossel e teasers do {ep_id} (gerado pelo pipeline).")
+        _gh("release", "upload", tag(ep_id), str(z), "--clobber")
+        print(f"  [media] {ep_id}: cache de voz salvo (tts.zip, {len(list(src.glob('11_*.mp3')))} falas)")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+def pull_tts(ep_id: str) -> None:
+    dst = ROOT / "output" / ep_id / "_work" / "tts"
+    if not exists(ep_id):
+        return
+    r = _gh("release", "view", tag(ep_id), "--json", "assets", "-q", ".assets[].name", check=False)
+    if "tts.zip" not in r.stdout.split():
+        return
+    tmp = Path(tempfile.mkdtemp(prefix="pulltts_"))
+    try:
+        _gh("release", "download", tag(ep_id), "--dir", str(tmp), "--pattern", "tts.zip")
+        dst.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(tmp / "tts.zip") as zf:
+            for n in zf.namelist():
+                if not (dst / n).exists():
+                    zf.extract(n, dst)
+        print(f"  [media] {ep_id}: cache de voz baixado (tts.zip)")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def pull(ep_id: str, what: tuple[str, ...] = ("video", "carousel", "teaser")) -> None:
     """Baixa da release o que faltar em output/epNN (video, frames, carousel, teaser)."""
     out = ROOT / "output" / ep_id

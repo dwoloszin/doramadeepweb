@@ -117,6 +117,19 @@ def pool_credits() -> tuple[float, list[tuple[str, float]]]:
     return tot, rows
 
 
+def cached_chars(cache_dir) -> float:
+    """Caracteres de voz JA pagos e guardados no cache (work/tts/11_*.json = palavras com tempo)."""
+    import json as _j
+    from pathlib import Path as _P
+    tot = 0.0
+    for f in _P(cache_dir).glob("11_*.json"):
+        try:
+            tot += sum(len(str(w[0])) + 1 for w in _j.loads(f.read_text(encoding="utf-8")))
+        except Exception:  # noqa: BLE001
+            pass
+    return tot
+
+
 def estimate(epd: dict) -> float:
     """Creditos de voz que o episodio vai gastar (falas + efeitos novos ~40/s)."""
     need = sum(len(strip_tags(ln.get("text", ""))) for sh in epd["shots"] for ln in sh.get("lines") or [])
@@ -249,7 +262,8 @@ def synthesize(text: str, out: Path, v: dict, model: str) -> list[tuple[str, flo
     for k in keys:
         c = pool.credits(k)
         if c is None or c < cost + key_min():   # sem consulta OK ou pouco credito: nao chama
-            print(f"    [11labs] chave ...{k[-4:]} com {c:.0f} creditos (precisa ~{cost:.0f}) — proxima")
+            saldo = "?" if c is None else f"{c:.0f}"
+            print(f"    [11labs] chave ...{k[-4:]} com {saldo} creditos (precisa ~{cost:.0f}) — proxima")
             if c is not None and c < 300:
                 pool.mark(k, "exhausted_at")
             continue

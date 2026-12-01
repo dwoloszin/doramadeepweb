@@ -91,7 +91,10 @@ def render_missing(dry: bool) -> None:
         # so gasta imagem se HOUVER voz para o episodio inteiro (14/11: sem credito o Actions
         # gerou as imagens do ep15 e travou na voz — desperdicio)
         from . import elevenlabs
-        ok, msg = elevenlabs.preflight(elevenlabs.estimate(epd), ep)   # consulta ANTES de qualquer chamada
+        if not dry:
+            media.pull_tts(ep)          # voz ja paga numa execucao anterior (que caiu no meio)
+        need = max(0.0, elevenlabs.estimate(epd) - elevenlabs.cached_chars(ROOT / "output" / ep / "_work" / "tts"))
+        ok, msg = elevenlabs.preflight(need, ep)   # consulta ANTES de qualquer chamada (so o que falta)
         if not ok:
             print(f"== {ep}: sem credito de voz suficiente — espera, sem gastar ({msg})")
             continue
@@ -105,7 +108,16 @@ def render_missing(dry: bool) -> None:
         if not ok:
             print(f"  {ep}: imagens ainda no lote do Gemini — continua na proxima execucao")
             continue
-        render.build(ep)
+        try:
+            render.build(ep)
+        except BaseException as exc:  # noqa: BLE001  caiu no meio: guarda a voz ja paga e segue
+            print(f"  {ep}: render falhou ({exc}) — salvando o cache de voz para a proxima execucao")
+            try:
+                media.push_tts(ep)
+            except Exception as e2:  # noqa: BLE001
+                print(f"    cache de voz nao foi salvo: {e2}")
+            continue
+        media.push_tts(ep)
         carousel.build(ep)
         if (story.episode(ep).get("teaser")):
             teaser.build(ep)
