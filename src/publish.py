@@ -140,6 +140,12 @@ def youtube_upload(cfg: Config, video: Path, meta: dict, srt: Path | None, when=
 # --------------------------------------------------------------------------
 # Instagram (Reel + carrossel) — arquivo fica publico no GitHub so durante o envio
 # --------------------------------------------------------------------------
+def _ok(r) -> None:
+    """Erro da Meta com o motivo (o raise_for_status escondia o texto: ex. bloqueio por excesso de posts)."""
+    if not r.ok:
+        raise RuntimeError(f"Instagram {r.status_code}: {r.text[:400]}")
+
+
 IG_STATE = ROOT / "output" / "instagram_token.json"
 
 
@@ -313,12 +319,12 @@ def instagram_reel(video: Path, caption: str) -> str:
         url = f"https://raw.githubusercontent.com/{repo}/main/{name}"
         r = requests.post(f"{api}/{me}/media", timeout=120, data={
             "media_type": "REELS", "video_url": url, "caption": caption[:2200], "access_token": tok})
-        r.raise_for_status()
+        _ok(r)
         cid = r.json()["id"]
         if _wait(cid, tok, api) != "FINISHED":
             raise RuntimeError("Instagram nao terminou de processar o Reel")
         r = requests.post(f"{api}/{me}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
-        r.raise_for_status()
+        _ok(r)
         print(f"  [instagram] Reel publicado: {r.json().get('id')}")
         return r.json().get("id")
     finally:
@@ -339,16 +345,16 @@ def instagram_carousel(images: list[Path], caption: str) -> str:
             r = requests.post(f"{api}/{me}/media", timeout=60, data={
                 "image_url": f"https://raw.githubusercontent.com/{repo}/main/{name}",
                 "is_carousel_item": "true", "access_token": tok})
-            r.raise_for_status()
+            _ok(r)
             children.append(r.json()["id"])
         r = requests.post(f"{api}/{me}/media", timeout=60, data={
             "media_type": "CAROUSEL", "children": ",".join(children),
             "caption": caption[:2200], "access_token": tok})
-        r.raise_for_status()
+        _ok(r)
         cid = r.json()["id"]
         _wait(cid, tok, api)
         r = requests.post(f"{api}/{me}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
-        r.raise_for_status()
+        _ok(r)
         print(f"  [instagram] carrossel publicado: {r.json().get('id')}")
         return r.json().get("id")
     finally:
@@ -379,11 +385,11 @@ def _ig_single(image: Path, *, caption: str = "", story: bool = False) -> str:
         else:
             data["caption"] = caption[:2200]
         r = requests.post(f"{api}/{me}/media", timeout=120, data=data)
-        r.raise_for_status()
+        _ok(r)
         cid = r.json()["id"]
         _wait(cid, tok, api)
         r = requests.post(f"{api}/{me}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
-        r.raise_for_status()
+        _ok(r)
         print(f"  [instagram] {'Story' if story else 'post'} publicado: {r.json().get('id')}")
         return r.json().get("id")
     finally:
