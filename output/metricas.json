@@ -92,12 +92,17 @@
     133,
     5,
     1
+   ],
+   "2026-12-07T15:00": [
+    141,
+    5,
+    1
    ]
   },
   "analytics": {
-   "views": 131,
-   "retencao_pct": 70.61,
-   "dur_media_s": 127,
+   "views": 140,
+   "retencao_pct": 65.96,
+   "dur_media_s": 118,
    "compart": 0,
    "inscritos": 1
   }
@@ -196,12 +201,17 @@
     96,
     4,
     0
+   ],
+   "2026-12-07T15:00": [
+    101,
+    4,
+    0
    ]
   },
   "analytics": {
-   "views": 96,
-   "retencao_pct": 33.81,
-   "dur_media_s": 60,
+   "views": 100,
+   "retencao_pct": 36.02,
+   "dur_media_s": 64,
    "compart": 0,
    "inscritos": 0
   }
@@ -295,10 +305,15 @@
     64,
     3,
     0
+   ],
+   "2026-12-07T15:00": [
+    65,
+    3,
+    0
    ]
   },
   "analytics": {
-   "views": 64,
+   "views": 65,
    "retencao_pct": 89.18,
    "dur_media_s": 8,
    "compart": 0,
@@ -399,12 +414,17 @@
     116,
     12,
     2
+   ],
+   "2026-12-07T15:00": [
+    122,
+    12,
+    2
    ]
   },
   "analytics": {
-   "views": 116,
-   "retencao_pct": 49.17,
-   "dur_media_s": 82,
+   "views": 122,
+   "retencao_pct": 46.79,
+   "dur_media_s": 78,
    "compart": 0,
    "inscritos": 1
   }
@@ -498,12 +518,17 @@
     34,
     1,
     0
+   ],
+   "2026-12-07T15:00": [
+    39,
+    2,
+    0
    ]
   },
   "analytics": {
-   "views": 34,
-   "retencao_pct": 86.4,
-   "dur_media_s": 8,
+   "views": 39,
+   "retencao_pct": 74.42,
+   "dur_media_s": 7,
    "compart": 0,
    "inscritos": 0
   }
@@ -597,10 +622,15 @@
     40,
     1,
     0
+   ],
+   "2026-12-07T15:00": [
+    41,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 40,
+   "views": 41,
    "retencao_pct": 93.14,
    "dur_media_s": 9,
    "compart": 0,
@@ -696,11 +726,16 @@
     58,
     3,
     0
+   ],
+   "2026-12-07T15:00": [
+    61,
+    3,
+    0
    ]
   },
   "analytics": {
-   "views": 58,
-   "retencao_pct": 111.64,
+   "views": 61,
+   "retencao_pct": 112.25,
    "dur_media_s": 10,
    "compart": 0,
    "inscritos": 0
@@ -787,12 +822,17 @@
     29,
     2,
     1
+   ],
+   "2026-12-07T15:00": [
+    36,
+    2,
+    1
    ]
   },
   "analytics": {
-   "views": 29,
-   "retencao_pct": 157.73,
-   "dur_media_s": 12,
+   "views": 36,
+   "retencao_pct": 147.91,
+   "dur_media_s": 11,
    "compart": 0,
    "inscritos": 0
   }
@@ -868,11 +908,16 @@
     103,
     0,
     0
+   ],
+   "2026-12-07T15:00": [
+    110,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 103,
-   "retencao_pct": 139.53,
+   "views": 110,
+   "retencao_pct": 138.42,
    "dur_media_s": 11,
    "compart": 0,
    "inscritos": 1
@@ -939,12 +984,17 @@
     4,
     0,
     0
+   ],
+   "2026-12-07T15:00": [
+    14,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 3,
-   "retencao_pct": 87.5,
-   "dur_media_s": 7,
+   "views": 14,
+   "retencao_pct": 150.45,
+   "dur_media_s": 12,
    "compart": 0,
    "inscritos": 0
   }
@@ -1009,7 +1059,19 @@
     38,
     4,
     0
+   ],
+   "2026-12-07T15:00": [
+    49,
+    6,
+    1
    ]
+  },
+  "analytics": {
+   "views": 47,
+   "retencao_pct": 62.21,
+   "dur_media_s": 108,
+   "compart": 1,
+   "inscritos": 0
   }
  },
  "NbQhDVhlZ3c": {
@@ -1058,7 +1120,19 @@
     0,
     0,
     0
+   ],
+   "2026-12-07T15:00": [
+    46,
+    1,
+    0
    ]
+  },
+  "analytics": {
+   "views": 46,
+   "retencao_pct": 82.7,
+   "dur_media_s": 6,
+   "compart": 0,
+   "inscritos": 0
   }
  },
  "1K5XnI6K-wM": {
@@ -1101,7 +1175,21 @@
    "#shorts",
    "#spoiler"
   ],
-  "live_at": "2026-12-03T12:00:00-03:00"
+  "live_at": "2026-12-03T12:00:00-03:00",
+  "snaps": {
+   "2026-12-07T15:00": [
+    15,
+    0,
+    0
+   ]
+  },
+  "analytics": {
+   "views": 14,
+   "retencao_pct": 94.59,
+   "dur_media_s": 7,
+   "compart": 0,
+   "inscritos": 0
+  }
  },
  "O2liReYuQTU": {
   "ep": "ep05",
@@ -1143,7 +1231,14 @@
    "#proximoepisodio",
    "#shorts"
   ],
-  "live_at": "2026-12-05T12:00:00-03:00"
+  "live_at": "2026-12-05T12:00:00-03:00",
+  "snaps": {
+   "2026-12-07T15:00": [
+    69,
+    1,
+    0
+   ]
+  }
  },
  "IzWv8l8iWlg": {
   "ep": "ep05",
@@ -1190,33 +1285,40 @@
    "#primeirobeijo",
    "#shorts"
   ],
-  "live_at": "2026-12-06T12:00:00-03:00"
+  "live_at": "2026-12-06T12:00:00-03:00",
+  "snaps": {
+   "2026-12-07T15:00": [
+    3,
+    1,
+    0
+   ]
+  }
  },
  "_canal": {
   "origem": [
    [
     "SHORTS",
-    515
-   ],
-   [
-    "YT_SEARCH",
-    82
+    608
    ],
    [
     "YT_CHANNEL",
-    62
+    107
+   ],
+   [
+    "YT_SEARCH",
+    96
    ],
    [
     "SUBSCRIBER",
-    8
+    10
+   ],
+   [
+    "PLAYLIST",
+    9
    ],
    [
     "NOTIFICATION",
     5
-   ],
-   [
-    "PLAYLIST",
-    2
    ],
    [
     "NO_LINK_OTHER",
@@ -1269,11 +1371,15 @@
     1
    ],
    [
+    "novela de dorama",
+    1
+   ],
+   [
     "novelas brasileiras capitulos completos",
     1
    ]
   ],
-  "atualizado": "2026-12-01"
+  "atualizado": "2026-12-07"
  },
  "Nncd0JovDIM": {
   "ep": "ep06",
@@ -1489,5 +1595,136 @@
    "#spoiler"
   ],
   "live_at": "2026-12-15T12:00:00-03:00"
+ },
+ "5VFdjdzvxjQ": {
+  "ep": "ep07",
+  "kind": "t2",
+  "tagset": "frutas",
+  "title": "🚨 Alerta de spoiler — Ep. 7: Pra quem são essas flores? #shorts",
+  "tags": [
+   "audiobook",
+   "beijo no rosto",
+   "crush",
+   "dorama",
+   "dorama brasileiro",
+   "doramas",
+   "doramas de frutas",
+   "flores",
+   "frutinovela",
+   "historia narrada",
+   "kdrama",
+   "kombi",
+   "novela",
+   "novela das frutas",
+   "novela de frutas",
+   "novelas de frutas",
+   "olhos verdes",
+   "primeiro amor",
+   "proximo episodio",
+   "spoiler",
+   "teaser",
+   "timidez",
+   "web novela"
+  ],
+  "hashtags": [
+   "#dorama",
+   "#historianarrada",
+   "#kdrama",
+   "#novela",
+   "#novelasdasfrutas",
+   "#novelasdefrutas",
+   "#shorts",
+   "#spoiler"
+  ],
+  "live_at": "2026-12-17T12:00:00-03:00"
+ },
+ "5EvOk5mOAkk": {
+  "ep": "ep07",
+  "kind": "t3",
+  "tagset": "frutas",
+  "title": "🎬 Próximo episódio — Ep. 7: O Café Derramado, as Flores na Mochila e a Kombi Enguiçada #shorts",
+  "tags": [
+   "audiobook",
+   "beijo no rosto",
+   "crush",
+   "dorama",
+   "dorama brasileiro",
+   "doramas",
+   "doramas de frutas",
+   "flores",
+   "frutinovela",
+   "historia narrada",
+   "kdrama",
+   "kombi",
+   "novela",
+   "novela das frutas",
+   "novela de frutas",
+   "novelas de frutas",
+   "olhos verdes",
+   "primeiro amor",
+   "proximo episodio",
+   "spoiler",
+   "teaser",
+   "timidez",
+   "web novela"
+  ],
+  "hashtags": [
+   "#dorama",
+   "#historianarrada",
+   "#kdrama",
+   "#novela",
+   "#novelasdasfrutas",
+   "#novelasdefrutas",
+   "#proximoepisodio",
+   "#shorts"
+  ],
+  "live_at": "2026-12-19T12:00:00-03:00"
+ },
+ "lM6IY8zhfcY": {
+  "ep": "ep07",
+  "kind": "episodio",
+  "tagset": "frutas",
+  "title": "Ep. 7 — As Flores na Mochila 🌸 #dorama #novela",
+  "tags": [
+   "audiobook",
+   "beijo no rosto",
+   "crush",
+   "dorama",
+   "dorama brasileiro",
+   "dorama da deep web",
+   "doramas",
+   "doramas de frutas",
+   "flores",
+   "frutinovela",
+   "historia narrada",
+   "kdrama",
+   "kombi",
+   "novela",
+   "novela das frutas",
+   "novela de frutas",
+   "novelas de frutas",
+   "olhos verdes",
+   "periferia de sao paulo",
+   "primeiro amor",
+   "romance",
+   "shorts",
+   "timidez",
+   "web novela"
+  ],
+  "hashtags": [
+   "#crush",
+   "#dorama",
+   "#doramasbrasil",
+   "#flores",
+   "#historianarrada",
+   "#kdrama",
+   "#novela",
+   "#novelasdasfrutas",
+   "#novelasdefrutas",
+   "#olhosverdes",
+   "#primeiroamor",
+   "#shorts"
+  ],
+  "live_at": "2026-12-20T12:00:00-03:00"
  }
 }

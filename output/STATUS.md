@@ -1,14 +1,14 @@
-# Andamento do Dorama — 01/12/2026 16:54
+# Andamento do Dorama — 07/12/2026 15:00
 
 | Ep | Título | Roteiro | Imagens | Voz + vídeo | Aprovado | Data | Já saiu |
 |---|---|---|---|---|---|---|---|
-| ep01 | O Garoto do Fundo da Sala e os Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-11-08 | YouTube |
-| ep02 | O Perfume das Frutas e a Madrugada Gelada | ✅ | ✅ | ✅ | ✅ | 2026-11-15 | YouTube |
-| ep03 | Vinte Folhas de Sulfite e Uma Bicicleta | ✅ | ✅ | ✅ | ✅ | 2026-11-22 | YouTube |
-| ep04 | O Caos Antes da Chegada e o Impacto dos Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-11-29 | YouTube |
+| ep01 | O Garoto do Fundo da Sala e os Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-11-08 | YouTube, Instagram |
+| ep02 | O Perfume das Frutas e a Madrugada Gelada | ✅ | ✅ | ✅ | ✅ | 2026-11-15 | YouTube, Instagram |
+| ep03 | Vinte Folhas de Sulfite e Uma Bicicleta | ✅ | ✅ | ✅ | ✅ | 2026-11-22 | YouTube, Instagram |
+| ep04 | O Caos Antes da Chegada e o Impacto dos Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-11-29 | YouTube, Instagram |
 | ep05 | Ensaios no Espelho, o Quase Beijo e a Casa Vazia | ✅ | ✅ | ✅ | ✅ | 2026-12-06 | YouTube |
 | ep06 | O Bilhete na Mesa, o Tique-Taque e a Decisão | ✅ | ✅ | ✅ | ✅ | 2026-12-13 | YouTube |
-| ep07 | O Café Derramado, as Flores na Mochila e a Kombi Enguiçada | ✅ | ✅ | ✅ | ✅ | 2026-12-20 | — |
+| ep07 | O Café Derramado, as Flores na Mochila e a Kombi Enguiçada | ✅ | ✅ | ✅ | ✅ | 2026-12-20 | YouTube |
 | ep08 | O Vídeo Cassete, as Três Pizzas e o Universo nos Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-12-27 | — |
 | ep09 | O Sonho das Dez Horas, o Adeus na Calçada e os Corações no Caderno | ✅ | ✅ | ✅ | ✅ | 2027-01-03 | — |
 | ep10 | O Universo num Pingo d'Água | ✅ | ✅ | ✅ | ✅ | 2027-01-10 | — |
@@ -22,8 +22,8 @@
 
 ## Voz (ElevenLabs)
 
-- Limite mensal do Dorama: 2846 de 27000 usados em 12/2026 → 24154 livres
-- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 4142
+- Limite mensal do Dorama: 3134 de 27000 usados em 12/2026 → 23866 livres
+- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 1739
 - ep15: precisa ~6104 (com folga de 30%) → esperando crédito
 - ep16: precisa ~4764 (com folga de 30%) → esperando crédito
 - ep17: precisa ~4226 (com folga de 30%) → esperando crédito
