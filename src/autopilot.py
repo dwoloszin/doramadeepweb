@@ -210,6 +210,11 @@ def _publish(*, dry: bool, now: dt.datetime | None) -> None:
         if yt and not checked["yt"]:
             publish.guard_accounts(cfg, youtube=True, instagram=False)
             checked["yt"] = True
+        pause = str(cfg.get("instagram.pause_until", "") or "")
+        if ig and pause and today.isoformat() < pause:
+            if checked["ig"] != "down":
+                print(f"  !! Instagram em pausa ate {pause} (config instagram.pause_until)")
+            checked["ig"] = "down"
         if ig and not checked["ig"]:
             try:
                 publish.guard_accounts(cfg, youtube=False, instagram=True)
@@ -291,13 +296,17 @@ def _publish(*, dry: bool, now: dt.datetime | None) -> None:
                     out = ROOT / "output" / ep
                     pub = (yaml.safe_load((ROOT / "story" / f"{ep}.yaml").read_text(encoding="utf-8")) or {}).get("publish", {})
                     cap = hashtags.add(pub.get("instagram_caption", ""))
-                    if "instagram_reel" in todo:
-                        pubs["instagram_reel"] = publish.instagram_reel(out / f"{ep}.mp4", cap)
-                        publish.save_status(ep, st)
-                    slides = sorted((out / "carousel").glob("*.jpg"))
-                    if "instagram_carousel" in todo and slides:
-                        pubs["instagram_carousel"] = publish.instagram_carousel(slides, cap)
-                        publish.save_status(ep, st)
+                    try:  # bloqueio da Meta (ex.: 2207051) NUNCA derruba o resto (YouTube, render)
+                        if "instagram_reel" in todo:
+                            pubs["instagram_reel"] = publish.instagram_reel(out / f"{ep}.mp4", cap)
+                            publish.save_status(ep, st)
+                        slides = sorted((out / "carousel").glob("*.jpg"))
+                        if "instagram_carousel" in todo and slides:
+                            pubs["instagram_carousel"] = publish.instagram_carousel(slides, cap)
+                            publish.save_status(ep, st)
+                    except Exception as exc:  # noqa: BLE001
+                        checked["ig"] = "down"
+                        print(f"  !! Instagram recusou ({str(exc)[:220]}) — sem mais Instagram hoje")
 
         # --- Teasers: so no proprio dia (dia perdido nao acumula)
         for tid, before in (sched.get("teasers") or {}).items():
@@ -319,7 +328,12 @@ def _publish(*, dry: bool, now: dt.datetime | None) -> None:
             if not feed.exists():
                 print(f"    {feed} ausente — pulei")
                 continue
-            pubs[key] = publish.instagram_image(feed, hashtags.add((item.get("caption") or "").strip()))
+            try:
+                pubs[key] = publish.instagram_image(feed, hashtags.add((item.get("caption") or "").strip()))
+            except Exception as exc:  # noqa: BLE001
+                checked["ig"] = "down"
+                print(f"  !! Instagram recusou o teaser ({str(exc)[:220]}) — sem mais Instagram hoje")
+                continue
             publish.save_status(ep, st)
             if story_img.exists():
                 try:
