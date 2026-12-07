@@ -146,6 +146,26 @@ def _ok(r) -> None:
         raise RuntimeError(f"Instagram {r.status_code}: {r.text[:400]}")
 
 
+def _publish(api: str, me: str, cid: str, tok: str) -> str:
+    """media_publish. ATENCAO: a Meta as vezes responde erro (ex. 403/2207051) mas PUBLICA mesmo assim
+    (dez/2026: 6 carrosseis repetidos do ep04). Antes de dar erro, confere se o container saiu."""
+    r = requests.post(f"{api}/{me}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
+    if r.ok:
+        return r.json().get("id")
+    time.sleep(10)
+    try:
+        st = requests.get(f"{api}/{cid}", params={"fields": "status_code", "access_token": tok}, timeout=30).json()
+        if st.get("status_code") == "PUBLISHED":
+            last = requests.get(f"{api}/{me}/media", params={"fields": "id", "limit": 1, "access_token": tok},
+                                timeout=30).json().get("data", [])
+            print("  [instagram] a Meta respondeu erro, mas o post SAIU — registrado (sem repetir)")
+            return last[0]["id"] if last else cid
+    except Exception:  # noqa: BLE001
+        pass
+    _ok(r)
+    return ""
+
+
 IG_STATE = ROOT / "output" / "instagram_token.json"
 
 
@@ -323,10 +343,9 @@ def instagram_reel(video: Path, caption: str) -> str:
         cid = r.json()["id"]
         if _wait(cid, tok, api) != "FINISHED":
             raise RuntimeError("Instagram nao terminou de processar o Reel")
-        r = requests.post(f"{api}/{me}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
-        _ok(r)
-        print(f"  [instagram] Reel publicado: {r.json().get('id')}")
-        return r.json().get("id")
+        mid = _publish(api, me, cid, tok)
+        print(f"  [instagram] Reel publicado: {mid}")
+        return mid
     finally:
         _unstage(repo)
 
@@ -353,10 +372,9 @@ def instagram_carousel(images: list[Path], caption: str) -> str:
         _ok(r)
         cid = r.json()["id"]
         _wait(cid, tok, api)
-        r = requests.post(f"{api}/{me}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
-        _ok(r)
-        print(f"  [instagram] carrossel publicado: {r.json().get('id')}")
-        return r.json().get("id")
+        mid = _publish(api, me, cid, tok)
+        print(f"  [instagram] carrossel publicado: {mid}")
+        return mid
     finally:
         _unstage(repo)
 
@@ -388,10 +406,9 @@ def _ig_single(image: Path, *, caption: str = "", story: bool = False) -> str:
         _ok(r)
         cid = r.json()["id"]
         _wait(cid, tok, api)
-        r = requests.post(f"{api}/{me}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
-        _ok(r)
-        print(f"  [instagram] {'Story' if story else 'post'} publicado: {r.json().get('id')}")
-        return r.json().get("id")
+        mid = _publish(api, me, cid, tok)
+        print(f"  [instagram] {'Story' if story else 'post'} publicado: {mid}")
+        return mid
     finally:
         _unstage(repo)
 
