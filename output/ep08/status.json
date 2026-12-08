@@ -1,5 +1,9 @@
 {
   "approved": true,
-  "published": {},
+  "published": {
+    "youtube_t1": "k19zfQOT7dU",
+    "youtube_t1_publish_at": "2026-12-22T12:00:00-03:00",
+    "youtube_t1_tagset": "frutas"
+  },
   "approved_at": "2026-11-13 19:27"
 }

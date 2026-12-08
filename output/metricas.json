@@ -97,6 +97,11 @@
     141,
     5,
     1
+   ],
+   "2026-12-08T15:00": [
+    142,
+    5,
+    1
    ]
   },
   "analytics": {
@@ -206,10 +211,15 @@
     101,
     4,
     0
+   ],
+   "2026-12-08T15:00": [
+    101,
+    4,
+    0
    ]
   },
   "analytics": {
-   "views": 100,
+   "views": 101,
    "retencao_pct": 36.02,
    "dur_media_s": 64,
    "compart": 0,
@@ -307,6 +317,11 @@
     0
    ],
    "2026-12-07T15:00": [
+    65,
+    3,
+    0
+   ],
+   "2026-12-08T15:00": [
     65,
     3,
     0
@@ -419,6 +434,11 @@
     122,
     12,
     2
+   ],
+   "2026-12-08T15:00": [
+    122,
+    12,
+    2
    ]
   },
   "analytics": {
@@ -520,6 +540,11 @@
     0
    ],
    "2026-12-07T15:00": [
+    39,
+    2,
+    0
+   ],
+   "2026-12-08T15:00": [
     39,
     2,
     0
@@ -627,6 +652,11 @@
     41,
     1,
     0
+   ],
+   "2026-12-08T15:00": [
+    41,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -731,6 +761,11 @@
     61,
     3,
     0
+   ],
+   "2026-12-08T15:00": [
+    61,
+    3,
+    0
    ]
   },
   "analytics": {
@@ -827,6 +862,11 @@
     36,
     2,
     1
+   ],
+   "2026-12-08T15:00": [
+    36,
+    2,
+    1
    ]
   },
   "analytics": {
@@ -913,6 +953,11 @@
     110,
     1,
     0
+   ],
+   "2026-12-08T15:00": [
+    110,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -986,6 +1031,11 @@
     0
    ],
    "2026-12-07T15:00": [
+    14,
+    1,
+    0
+   ],
+   "2026-12-08T15:00": [
     14,
     1,
     0
@@ -1064,12 +1114,17 @@
     49,
     6,
     1
+   ],
+   "2026-12-08T15:00": [
+    49,
+    6,
+    1
    ]
   },
   "analytics": {
-   "views": 47,
-   "retencao_pct": 62.21,
-   "dur_media_s": 108,
+   "views": 49,
+   "retencao_pct": 60.24,
+   "dur_media_s": 105,
    "compart": 1,
    "inscritos": 0
   }
@@ -1122,6 +1177,11 @@
     0
    ],
    "2026-12-07T15:00": [
+    46,
+    1,
+    0
+   ],
+   "2026-12-08T15:00": [
     46,
     1,
     0
@@ -1181,6 +1241,11 @@
     15,
     0,
     0
+   ],
+   "2026-12-08T15:00": [
+    15,
+    0,
+    0
    ]
   },
   "analytics": {
@@ -1237,7 +1302,19 @@
     69,
     1,
     0
+   ],
+   "2026-12-08T15:00": [
+    71,
+    1,
+    0
    ]
+  },
+  "analytics": {
+   "views": 68,
+   "retencao_pct": 132.65,
+   "dur_media_s": 10,
+   "compart": 0,
+   "inscritos": 0
   }
  },
  "IzWv8l8iWlg": {
@@ -1291,6 +1368,11 @@
     3,
     1,
     0
+   ],
+   "2026-12-08T15:00": [
+    5,
+    1,
+    0
    ]
   }
  },
@@ -1298,7 +1380,7 @@
   "origem": [
    [
     "SHORTS",
-    608
+    673
    ],
    [
     "YT_CHANNEL",
@@ -1306,11 +1388,11 @@
    ],
    [
     "YT_SEARCH",
-    96
+    100
    ],
    [
     "SUBSCRIBER",
-    10
+    12
    ],
    [
     "PLAYLIST",
@@ -1379,7 +1461,7 @@
     1
    ]
   ],
-  "atualizado": "2026-12-07"
+  "atualizado": "2026-12-08"
  },
  "Nncd0JovDIM": {
   "ep": "ep06",
@@ -1421,7 +1503,14 @@
    "#shorts",
    "#spoiler"
   ],
-  "live_at": "2026-12-08T12:00:00-03:00"
+  "live_at": "2026-12-08T12:00:00-03:00",
+  "snaps": {
+   "2026-12-08T15:00": [
+    0,
+    0,
+    0
+   ]
+  }
  },
  "3L2E7ULNQ9U": {
   "ep": "ep06",
@@ -1726,5 +1815,48 @@
    "#shorts"
   ],
   "live_at": "2026-12-20T12:00:00-03:00"
+ },
+ "k19zfQOT7dU": {
+  "ep": "ep08",
+  "kind": "t1",
+  "tagset": "frutas",
+  "title": "🚨 Alerta de spoiler — Ep. 8: O que será que aconteceu pra deixar o Davi ASSIM? #shorts",
+  "tags": [
+   "anos 90",
+   "audiobook",
+   "dorama",
+   "dorama brasileiro",
+   "doramas",
+   "doramas de frutas",
+   "frutinovela",
+   "historia narrada",
+   "kdrama",
+   "nostalgia",
+   "novela",
+   "novela das frutas",
+   "novela de frutas",
+   "novelas de frutas",
+   "olhos verdes",
+   "periferia de sao paulo",
+   "primeiro amor",
+   "proximo episodio",
+   "romance",
+   "spoiler",
+   "teaser",
+   "video cassete",
+   "web novela"
+  ],
+  "hashtags": [
+   "#dorama",
+   "#historianarrada",
+   "#kdrama",
+   "#novela",
+   "#novelasdasfrutas",
+   "#novelasdefrutas",
+   "#primeiroamor",
+   "#shorts",
+   "#spoiler"
+  ],
+  "live_at": "2026-12-22T12:00:00-03:00"
  }
 }
