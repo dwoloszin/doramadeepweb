@@ -1,25 +1,25 @@
 # Desempenho no YouTube (considerando o tempo no ar)
 
-_Atualizado: 08/12/2026 15:00. Para comparar vídeos de idades diferentes use as colunas D1/D3/D7 (números com 1, 3 e 7 dias no ar; — = sem foto naquela idade) ou as taxas por dia. Engajamento = (likes + comentários) ÷ views._
+_Atualizado: 09/12/2026 15:00. Para comparar vídeos de idades diferentes use as colunas D1/D3/D7 (números com 1, 3 e 7 dias no ar; — = sem foto naquela idade) ou as taxas por dia. Engajamento = (likes + comentários) ÷ views._
 
 | Ep | Tipo | Hashtags | No ar | Views | Likes | Coment. | Views/dia | Likes/dia | Engaj. | Views D1/D3/D7 | Likes D1/D3/D7 | Engaj. D3 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ep01 | episodio | base | 26.0 d | 142 | 5 | 1 | 5 | 0.2 | 4.2% | — / — / — | — / — / — | — |
-| ep02 | episodio | base | 23.0 d | 101 | 4 | 0 | 4 | 0.2 | 4.0% | — / — / 82 | — / — / 3 | — |
-| ep02 | t3 | base | 23.8 d | 65 | 3 | 0 | 3 | 0.1 | 4.6% | — / — / — | — / — / — | — |
-| ep03 | episodio | base | 16.0 d | 122 | 12 | 2 | 8 | 0.8 | 11.5% | 100 / 110 / 116 | 9 / 10 / 12 | 10.0% |
-| ep03 | t1 | base | 21.0 d | 39 | 2 | 0 | 2 | 0.1 | 5.1% | — / — / 32 | — / — / 1 | — |
-| ep03 | t2 | base | 19.0 d | 41 | 1 | 0 | 2 | 0.1 | 2.4% | — / 39 / 39 | — / 1 / 1 | 2.6% |
-| ep03 | t3 | base | 17.0 d | 61 | 3 | 0 | 4 | 0.2 | 4.9% | 38 / 53 / 58 | 2 / 2 / 3 | 3.8% |
-| ep04 | episodio | frutas | 9.0 d | 49 | 6 | 1 | 5 | 0.7 | 14.3% | 37 / — / — | 4 / — / — | — |
-| ep04 | t1 | frutas | 14.0 d | 36 | 2 | 1 | 3 | 0.1 | 8.3% | 23 / 29 / 29 | 1 / 2 / 2 | 10.3% |
-| ep04 | t2 | frutas | 12.0 d | 110 | 1 | 0 | 9 | 0.1 | 0.9% | 102 / 103 / — | 0 / 0 / — | 0.0% |
-| ep04 | t3 | frutas | 10.0 d | 14 | 1 | 0 | 1 | 0.1 | 7.1% | 3 / 4 / — | 0 / 0 / — | 0.0% |
-| ep05 | episodio | frutas | 2.0 d | 5 | 1 | 0 | 2 | 0.5 | 20.0% | 3 / — / — | 1 / — / — | — |
-| ep05 | t1 | frutas | 7.0 d | 46 | 1 | 0 | 7 | 0.1 | 2.2% | — / — / 46 | — / — / 1 | — |
-| ep05 | t2 | frutas | 5.0 d | 15 | 0 | 0 | 3 | 0.0 | 0.0% | — / — / — | — / — / — | — |
-| ep05 | t3 | frutas | 3.0 d | 71 | 1 | 0 | 24 | 0.3 | 1.4% | — / 71 / — | — / 1 / — | 1.4% |
-| ep06 | t1 | frutas | 0.5 d | 0 | 0 | 0 | 0 | 0.0 | — | — / — / — | — / — / — | — |
+| ep01 | episodio | base | 27.0 d | 142 | 5 | 1 | 5 | 0.2 | 4.2% | — / — / — | — / — / — | — |
+| ep02 | episodio | base | 24.0 d | 101 | 4 | 0 | 4 | 0.2 | 4.0% | — / — / 82 | — / — / 3 | — |
+| ep02 | t3 | base | 24.8 d | 65 | 3 | 0 | 3 | 0.1 | 4.6% | — / — / — | — / — / — | — |
+| ep03 | episodio | base | 17.0 d | 122 | 12 | 2 | 7 | 0.7 | 11.5% | 100 / 110 / 116 | 9 / 10 / 12 | 10.0% |
+| ep03 | t1 | base | 22.0 d | 39 | 2 | 0 | 2 | 0.1 | 5.1% | — / — / 32 | — / — / 1 | — |
+| ep03 | t2 | base | 20.0 d | 41 | 1 | 0 | 2 | 0.1 | 2.4% | — / 39 / 39 | — / 1 / 1 | 2.6% |
+| ep03 | t3 | base | 18.0 d | 61 | 3 | 0 | 3 | 0.2 | 4.9% | 38 / 53 / 58 | 2 / 2 / 3 | 3.8% |
+| ep04 | episodio | frutas | 10.0 d | 49 | 6 | 1 | 5 | 0.6 | 14.3% | 37 / — / — | 4 / — / — | — |
+| ep04 | t1 | frutas | 15.0 d | 36 | 2 | 1 | 2 | 0.1 | 8.3% | 23 / 29 / 29 | 1 / 2 / 2 | 10.3% |
+| ep04 | t2 | frutas | 13.0 d | 110 | 1 | 0 | 8 | 0.1 | 0.9% | 102 / 103 / — | 0 / 0 / — | 0.0% |
+| ep04 | t3 | frutas | 11.0 d | 14 | 1 | 0 | 1 | 0.1 | 7.1% | 3 / 4 / — | 0 / 0 / — | 0.0% |
+| ep05 | episodio | frutas | 3.0 d | 5 | 1 | 0 | 2 | 0.3 | 20.0% | 3 / 5 / — | 1 / 1 / — | 20.0% |
+| ep05 | t1 | frutas | 8.0 d | 46 | 1 | 0 | 6 | 0.1 | 2.2% | — / — / 46 | — / — / 1 | — |
+| ep05 | t2 | frutas | 6.0 d | 15 | 0 | 0 | 2 | 0.0 | 0.0% | — / — / — | — / — / — | — |
+| ep05 | t3 | frutas | 4.0 d | 73 | 1 | 0 | 18 | 0.2 | 1.4% | — / 71 / — | — / 1 / — | 1.4% |
+| ep06 | t1 | frutas | 1.0 d | 2 | 0 | 0 | 2 | 0.0 | 0.0% | 2 / — / — | 0 / — / — | — |
 
 ## Média por conjunto de hashtags (mesma idade: 3 dias no ar)
 
@@ -27,6 +27,7 @@ _Atualizado: 08/12/2026 15:00. Para comparar vídeos de idades diferentes use as
 |---|---|---|---|---|---|---|
 | base | episodio | 1 | 110 | 10.0 | 1.0 | 10.0% |
 | base | teaser | 2 | 46 | 1.5 | 0.0 | 3.3% |
+| frutas | episodio | 1 | 5 | 1.0 | 0.0 | 20.0% |
 | frutas | teaser | 4 | 52 | 0.8 | 0.2 | 1.9% |
 
 ## Retenção e crescimento (YouTube Analytics, atraso de ~2 dias)
@@ -35,7 +36,7 @@ _Retenção = % média do vídeo que a pessoa assiste (no Shorts é o que mais p
 
 | Ep | Tipo | Views | Retenção | Tempo médio | Compart. | Inscritos ganhos |
 |---|---|---|---|---|---|---|
-| ep01 | episodio | 140 | 66% | 118s | 0 | 1 |
+| ep01 | episodio | 141 | 66% | 118s | 0 | 1 |
 | ep02 | episodio | 101 | 36% | 64s | 0 | 0 |
 | ep02 | t3 | 65 | 89% | 8s | 0 | 0 |
 | ep03 | episodio | 122 | 47% | 78s | 0 | 1 |
@@ -46,18 +47,19 @@ _Retenção = % média do vídeo que a pessoa assiste (no Shorts é o que mais p
 | ep04 | t1 | 36 | 148% | 11s | 0 | 0 |
 | ep04 | t2 | 110 | 138% | 11s | 0 | 1 |
 | ep04 | t3 | 14 | 150% | 12s | 0 | 0 |
+| ep05 | episodio | 3 | 101% | 178s | 0 | 0 |
 | ep05 | t1 | 46 | 83% | 6s | 0 | 0 |
-| ep05 | t2 | 14 | 95% | 7s | 0 | 0 |
-| ep05 | t3 | 68 | 133% | 10s | 0 | 0 |
+| ep05 | t2 | 15 | 95% | 7s | 0 | 0 |
+| ep05 | t3 | 71 | 129% | 10s | 0 | 0 |
 
 ## De onde vêm as views (canal todo)
 
-- feed do Shorts: 673
+- feed do Shorts: 675
 - página do canal: 107
-- busca do YouTube: 100
+- busca do YouTube: 102
 - inscritos: 12
 - playlist: 9
-- notificações: 5
+- notificações: 7
 
 ## O que as pessoas buscaram para chegar aqui
 
