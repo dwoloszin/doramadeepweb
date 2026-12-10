@@ -1,4 +1,4 @@
-# Andamento do Dorama — 09/12/2026 15:00
+# Andamento do Dorama — 10/12/2026 15:05
 
 | Ep | Título | Roteiro | Imagens | Voz + vídeo | Aprovado | Data | Já saiu |
 |---|---|---|---|---|---|---|---|
@@ -6,7 +6,7 @@
 | ep02 | O Perfume das Frutas e a Madrugada Gelada | ✅ | ✅ | ✅ | ✅ | 2026-11-15 | YouTube, Instagram |
 | ep03 | Vinte Folhas de Sulfite e Uma Bicicleta | ✅ | ✅ | ✅ | ✅ | 2026-11-22 | YouTube, Instagram |
 | ep04 | O Caos Antes da Chegada e o Impacto dos Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-11-29 | YouTube, Instagram |
-| ep05 | Ensaios no Espelho, o Quase Beijo e a Casa Vazia | ✅ | ✅ | ✅ | ✅ | 2026-12-06 | YouTube |
+| ep05 | Ensaios no Espelho, o Quase Beijo e a Casa Vazia | ✅ | ✅ | ✅ | ✅ | 2026-12-06 | YouTube, Instagram |
 | ep06 | O Bilhete na Mesa, o Tique-Taque e a Decisão | ✅ | ✅ | ✅ | ✅ | 2026-12-13 | YouTube |
 | ep07 | O Café Derramado, as Flores na Mochila e a Kombi Enguiçada | ✅ | ✅ | ✅ | ✅ | 2026-12-20 | YouTube |
 | ep08 | O Vídeo Cassete, as Três Pizzas e o Universo nos Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-12-27 | — |
@@ -23,7 +23,7 @@
 ## Voz (ElevenLabs)
 
 - Limite mensal do Dorama: 3292 de 27000 usados em 12/2026 → 23708 livres
-- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 910
+- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 0
 - ep15: precisa ~6104 (com folga de 30%) → esperando crédito
 - ep16: precisa ~4764 (com folga de 30%) → esperando crédito
 - ep17: precisa ~4226 (com folga de 30%) → esperando crédito
