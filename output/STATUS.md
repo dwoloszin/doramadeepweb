@@ -1,4 +1,4 @@
-# Andamento do Dorama — 10/12/2026 15:05
+# Andamento do Dorama — 11/12/2026 15:01
 
 | Ep | Título | Roteiro | Imagens | Voz + vídeo | Aprovado | Data | Já saiu |
 |---|---|---|---|---|---|---|---|
