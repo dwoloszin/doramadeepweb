@@ -117,6 +117,11 @@
     143,
     5,
     1
+   ],
+   "2026-12-12T15:09": [
+    143,
+    5,
+    1
    ]
   },
   "analytics": {
@@ -246,6 +251,11 @@
     101,
     4,
     0
+   ],
+   "2026-12-12T15:09": [
+    101,
+    4,
+    0
    ]
   },
   "analytics": {
@@ -367,6 +377,11 @@
     0
    ],
    "2026-12-11T15:01": [
+    65,
+    3,
+    0
+   ],
+   "2026-12-12T15:09": [
     65,
     3,
     0
@@ -499,6 +514,11 @@
     122,
     12,
     2
+   ],
+   "2026-12-12T15:09": [
+    122,
+    12,
+    2
    ]
   },
   "analytics": {
@@ -620,6 +640,11 @@
     0
    ],
    "2026-12-11T15:01": [
+    39,
+    2,
+    0
+   ],
+   "2026-12-12T15:09": [
     39,
     2,
     0
@@ -747,6 +772,11 @@
     41,
     1,
     0
+   ],
+   "2026-12-12T15:09": [
+    41,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -871,6 +901,11 @@
     61,
     3,
     0
+   ],
+   "2026-12-12T15:09": [
+    61,
+    3,
+    0
    ]
   },
   "analytics": {
@@ -987,6 +1022,11 @@
     36,
     2,
     1
+   ],
+   "2026-12-12T15:09": [
+    36,
+    2,
+    1
    ]
   },
   "analytics": {
@@ -1093,6 +1133,11 @@
     110,
     1,
     0
+   ],
+   "2026-12-12T15:09": [
+    110,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -1186,6 +1231,11 @@
     0
    ],
    "2026-12-11T15:01": [
+    14,
+    1,
+    0
+   ],
+   "2026-12-12T15:09": [
     14,
     1,
     0
@@ -1284,6 +1334,11 @@
     49,
     6,
     1
+   ],
+   "2026-12-12T15:09": [
+    49,
+    6,
+    1
    ]
   },
   "analytics": {
@@ -1365,6 +1420,11 @@
     46,
     1,
     0
+   ],
+   "2026-12-12T15:09": [
+    46,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -1441,6 +1501,11 @@
     15,
     0,
     0
+   ],
+   "2026-12-12T15:09": [
+    15,
+    0,
+    0
    ]
   },
   "analytics": {
@@ -1514,6 +1579,11 @@
     0
    ],
    "2026-12-11T15:01": [
+    73,
+    1,
+    0
+   ],
+   "2026-12-12T15:09": [
     73,
     1,
     0
@@ -1598,6 +1668,11 @@
     5,
     1,
     0
+   ],
+   "2026-12-12T15:09": [
+    5,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -1620,7 +1695,7 @@
    ],
    [
     "YT_SEARCH",
-    106
+    107
    ],
    [
     "SUBSCRIBER",
@@ -1693,7 +1768,7 @@
     1
    ]
   ],
-  "atualizado": "2026-12-11"
+  "atualizado": "2026-12-12"
  },
  "Nncd0JovDIM": {
   "ep": "ep06",
@@ -1756,12 +1831,17 @@
     4,
     1,
     0
+   ],
+   "2026-12-12T15:09": [
+    4,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 2,
-   "retencao_pct": 75,
-   "dur_media_s": 6,
+   "views": 3,
+   "retencao_pct": 43.75,
+   "dur_media_s": 3,
    "compart": 0,
    "inscritos": 0
   }
@@ -1817,6 +1897,11 @@
     8,
     1,
     0
+   ],
+   "2026-12-12T15:09": [
+    8,
+    1,
+    0
    ]
   }
  },
@@ -1860,7 +1945,14 @@
    "#proximoepisodio",
    "#shorts"
   ],
-  "live_at": "2026-12-12T12:00:00-03:00"
+  "live_at": "2026-12-12T12:00:00-03:00",
+  "snaps": {
+   "2026-12-12T15:09": [
+    0,
+    0,
+    0
+   ]
+  }
  },
  "mTt2JIiH9nA": {
   "ep": "ep06",
@@ -2167,5 +2259,48 @@
    "#spoiler"
   ],
   "live_at": "2026-12-24T12:00:00-03:00"
+ },
+ "cYkcoG4LivY": {
+  "ep": "ep08",
+  "kind": "t3",
+  "tagset": "frutas",
+  "title": "🎬 Próximo episódio — Ep. 8: O Vídeo Cassete, as Três Pizzas e o Universo nos Olhos Verdes #shorts",
+  "tags": [
+   "anos 90",
+   "audiobook",
+   "dorama",
+   "dorama brasileiro",
+   "doramas",
+   "doramas de frutas",
+   "frutinovela",
+   "historia narrada",
+   "kdrama",
+   "nostalgia",
+   "novela",
+   "novela das frutas",
+   "novela de frutas",
+   "novelas de frutas",
+   "olhos verdes",
+   "periferia de sao paulo",
+   "primeiro amor",
+   "proximo episodio",
+   "romance",
+   "spoiler",
+   "teaser",
+   "video cassete",
+   "web novela"
+  ],
+  "hashtags": [
+   "#anos90",
+   "#dorama",
+   "#historianarrada",
+   "#kdrama",
+   "#novela",
+   "#novelasdasfrutas",
+   "#novelasdefrutas",
+   "#proximoepisodio",
+   "#shorts"
+  ],
+  "live_at": "2026-12-26T12:00:00-03:00"
  }
 }
