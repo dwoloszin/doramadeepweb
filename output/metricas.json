@@ -122,10 +122,15 @@
     143,
     5,
     1
+   ],
+   "2026-12-13T15:03": [
+    143,
+    5,
+    1
    ]
   },
   "analytics": {
-   "views": 142,
+   "views": 143,
    "retencao_pct": 65.96,
    "dur_media_s": 118,
    "compart": 0,
@@ -256,6 +261,11 @@
     101,
     4,
     0
+   ],
+   "2026-12-13T15:03": [
+    101,
+    4,
+    0
    ]
   },
   "analytics": {
@@ -382,6 +392,11 @@
     0
    ],
    "2026-12-12T15:09": [
+    65,
+    3,
+    0
+   ],
+   "2026-12-13T15:03": [
     65,
     3,
     0
@@ -519,6 +534,11 @@
     122,
     12,
     2
+   ],
+   "2026-12-13T15:03": [
+    122,
+    12,
+    2
    ]
   },
   "analytics": {
@@ -645,6 +665,11 @@
     0
    ],
    "2026-12-12T15:09": [
+    39,
+    2,
+    0
+   ],
+   "2026-12-13T15:03": [
     39,
     2,
     0
@@ -777,6 +802,11 @@
     41,
     1,
     0
+   ],
+   "2026-12-13T15:03": [
+    41,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -906,6 +936,11 @@
     61,
     3,
     0
+   ],
+   "2026-12-13T15:03": [
+    61,
+    3,
+    0
    ]
   },
   "analytics": {
@@ -1027,6 +1062,11 @@
     36,
     2,
     1
+   ],
+   "2026-12-13T15:03": [
+    36,
+    2,
+    1
    ]
   },
   "analytics": {
@@ -1138,6 +1178,11 @@
     110,
     1,
     0
+   ],
+   "2026-12-13T15:03": [
+    111,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -1236,6 +1281,11 @@
     0
    ],
    "2026-12-12T15:09": [
+    14,
+    1,
+    0
+   ],
+   "2026-12-13T15:03": [
     14,
     1,
     0
@@ -1339,6 +1389,11 @@
     49,
     6,
     1
+   ],
+   "2026-12-13T15:03": [
+    49,
+    6,
+    1
    ]
   },
   "analytics": {
@@ -1425,6 +1480,11 @@
     46,
     1,
     0
+   ],
+   "2026-12-13T15:03": [
+    46,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -1503,6 +1563,11 @@
     0
    ],
    "2026-12-12T15:09": [
+    15,
+    0,
+    0
+   ],
+   "2026-12-13T15:03": [
     15,
     0,
     0
@@ -1585,6 +1650,11 @@
    ],
    "2026-12-12T15:09": [
     73,
+    1,
+    0
+   ],
+   "2026-12-13T15:03": [
+    74,
     1,
     0
    ]
@@ -1673,6 +1743,11 @@
     5,
     1,
     0
+   ],
+   "2026-12-13T15:03": [
+    5,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -1687,7 +1762,7 @@
   "origem": [
    [
     "SHORTS",
-    678
+    686
    ],
    [
     "YT_CHANNEL",
@@ -1695,11 +1770,11 @@
    ],
    [
     "YT_SEARCH",
-    107
+    108
    ],
    [
     "SUBSCRIBER",
-    12
+    13
    ],
    [
     "PLAYLIST",
@@ -1768,7 +1843,7 @@
     1
    ]
   ],
-  "atualizado": "2026-12-12"
+  "atualizado": "2026-12-13"
  },
  "Nncd0JovDIM": {
   "ep": "ep06",
@@ -1836,12 +1911,17 @@
     4,
     1,
     0
+   ],
+   "2026-12-13T15:03": [
+    4,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 3,
-   "retencao_pct": 43.75,
-   "dur_media_s": 3,
+   "views": 4,
+   "retencao_pct": 60.199999999999996,
+   "dur_media_s": 4,
    "compart": 0,
    "inscritos": 0
   }
@@ -1902,7 +1982,19 @@
     8,
     1,
     0
+   ],
+   "2026-12-13T15:03": [
+    8,
+    1,
+    0
    ]
+  },
+  "analytics": {
+   "views": 8,
+   "retencao_pct": 65,
+   "dur_media_s": 5,
+   "compart": 0,
+   "inscritos": 0
   }
  },
  "xvXm1ETpdUc": {
@@ -1948,6 +2040,11 @@
   "live_at": "2026-12-12T12:00:00-03:00",
   "snaps": {
    "2026-12-12T15:09": [
+    0,
+    0,
+    0
+   ],
+   "2026-12-13T15:03": [
     0,
     0,
     0
@@ -1999,7 +2096,14 @@
    "#primeiroamor",
    "#shorts"
   ],
-  "live_at": "2026-12-13T12:00:00-03:00"
+  "live_at": "2026-12-13T12:00:00-03:00",
+  "snaps": {
+   "2026-12-13T15:03": [
+    0,
+    0,
+    0
+   ]
+  }
  },
  "TyPUxNUPmk4": {
   "ep": "ep07",
@@ -2302,5 +2406,50 @@
    "#shorts"
   ],
   "live_at": "2026-12-26T12:00:00-03:00"
+ },
+ "7v-E6v42WyA": {
+  "ep": "ep08",
+  "kind": "episodio",
+  "tagset": "frutas",
+  "title": "Ep. 8 — As Três Pizzas e os Olhos Verdes 💚 #dorama #novela",
+  "tags": [
+   "anos 90",
+   "audiobook",
+   "dorama",
+   "dorama brasileiro",
+   "dorama da deep web",
+   "doramas",
+   "doramas de frutas",
+   "frutinovela",
+   "historia narrada",
+   "kdrama",
+   "nostalgia",
+   "novela",
+   "novela das frutas",
+   "novela de frutas",
+   "novelas de frutas",
+   "olhos verdes",
+   "periferia de sao paulo",
+   "primeiro amor",
+   "romance",
+   "shorts",
+   "video cassete",
+   "web novela"
+  ],
+  "hashtags": [
+   "#anos90",
+   "#dorama",
+   "#doramasbrasil",
+   "#historianarrada",
+   "#kdrama",
+   "#novela",
+   "#novelasdasfrutas",
+   "#novelasdefrutas",
+   "#olhosverdes",
+   "#primeiroamor",
+   "#shorts",
+   "#videocassete"
+  ],
+  "live_at": "2026-12-27T12:00:00-03:00"
  }
 }

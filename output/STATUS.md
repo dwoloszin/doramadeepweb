@@ -1,4 +1,4 @@
-# Andamento do Dorama — 12/12/2026 15:09
+# Andamento do Dorama — 13/12/2026 15:03
 
 | Ep | Título | Roteiro | Imagens | Voz + vídeo | Aprovado | Data | Já saiu |
 |---|---|---|---|---|---|---|---|
@@ -9,7 +9,7 @@
 | ep05 | Ensaios no Espelho, o Quase Beijo e a Casa Vazia | ✅ | ✅ | ✅ | ✅ | 2026-12-06 | YouTube, Instagram |
 | ep06 | O Bilhete na Mesa, o Tique-Taque e a Decisão | ✅ | ✅ | ✅ | ✅ | 2026-12-13 | YouTube |
 | ep07 | O Café Derramado, as Flores na Mochila e a Kombi Enguiçada | ✅ | ✅ | ✅ | ✅ | 2026-12-20 | YouTube |
-| ep08 | O Vídeo Cassete, as Três Pizzas e o Universo nos Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-12-27 | — |
+| ep08 | O Vídeo Cassete, as Três Pizzas e o Universo nos Olhos Verdes | ✅ | ✅ | ✅ | ✅ | 2026-12-27 | YouTube |
 | ep09 | O Sonho das Dez Horas, o Adeus na Calçada e os Corações no Caderno | ✅ | ✅ | ✅ | ✅ | 2027-01-03 | — |
 | ep10 | O Universo num Pingo d'Água | ✅ | ✅ | ✅ | ✅ | 2027-01-10 | — |
 | ep11 | A Lâmina Secreta e o Telefone que Tocou | ✅ | ✅ | ✅ | ✅ | 2027-01-17 | — |
@@ -22,8 +22,8 @@
 
 ## Voz (ElevenLabs)
 
-- Limite mensal do Dorama: 9311 de 27000 usados em 12/2026 → 17689 livres
-- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 3929
+- Limite mensal do Dorama: 13249 de 27000 usados em 12/2026 → 13751 livres
+- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 2046
 - ep15: precisa ~6104 (com folga de 30%) → esperando crédito
 - ep16: precisa ~4764 (com folga de 30%) → esperando crédito
 - ep17: precisa ~4226 (com folga de 30%) → esperando crédito
