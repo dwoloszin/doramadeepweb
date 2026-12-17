@@ -142,12 +142,17 @@
     147,
     5,
     1
+   ],
+   "2026-12-17T15:01": [
+    147,
+    5,
+    1
    ]
   },
   "analytics": {
-   "views": 143,
-   "retencao_pct": 65.96,
-   "dur_media_s": 118,
+   "views": 147,
+   "retencao_pct": 63.18,
+   "dur_media_s": 113,
    "compart": 0,
    "inscritos": 1
   }
@@ -296,12 +301,17 @@
     103,
     4,
     0
+   ],
+   "2026-12-17T15:01": [
+    103,
+    4,
+    0
    ]
   },
   "analytics": {
-   "views": 102,
-   "retencao_pct": 36.02,
-   "dur_media_s": 64,
+   "views": 103,
+   "retencao_pct": 35.22,
+   "dur_media_s": 63,
    "compart": 0,
    "inscritos": 0
   }
@@ -442,6 +452,11 @@
     0
    ],
    "2026-12-16T15:06": [
+    65,
+    3,
+    0
+   ],
+   "2026-12-17T15:01": [
     65,
     3,
     0
@@ -599,12 +614,17 @@
     123,
     12,
     2
+   ],
+   "2026-12-17T15:01": [
+    123,
+    12,
+    2
    ]
   },
   "analytics": {
-   "views": 122,
-   "retencao_pct": 46.79,
-   "dur_media_s": 78,
+   "views": 123,
+   "retencao_pct": 46.24,
+   "dur_media_s": 77,
    "compart": 0,
    "inscritos": 1
   }
@@ -745,6 +765,11 @@
     0
    ],
    "2026-12-16T15:06": [
+    39,
+    2,
+    0
+   ],
+   "2026-12-17T15:01": [
     39,
     2,
     0
@@ -897,6 +922,11 @@
     41,
     1,
     0
+   ],
+   "2026-12-17T15:01": [
+    41,
+    1,
+    0
    ]
   },
   "analytics": {
@@ -1046,6 +1076,11 @@
     61,
     3,
     0
+   ],
+   "2026-12-17T15:01": [
+    61,
+    3,
+    0
    ]
   },
   "analytics": {
@@ -1187,6 +1222,11 @@
     36,
     2,
     1
+   ],
+   "2026-12-17T15:01": [
+    36,
+    2,
+    1
    ]
   },
   "analytics": {
@@ -1318,10 +1358,15 @@
     112,
     1,
     0
+   ],
+   "2026-12-17T15:01": [
+    112,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 111,
+   "views": 112,
    "retencao_pct": 138.42,
    "dur_media_s": 11,
    "compart": 0,
@@ -1436,6 +1481,11 @@
     0
    ],
    "2026-12-16T15:06": [
+    14,
+    1,
+    0
+   ],
+   "2026-12-17T15:01": [
     14,
     1,
     0
@@ -1559,12 +1609,17 @@
     52,
     6,
     1
+   ],
+   "2026-12-17T15:01": [
+    52,
+    6,
+    1
    ]
   },
   "analytics": {
-   "views": 51,
-   "retencao_pct": 60.24,
-   "dur_media_s": 105,
+   "views": 52,
+   "retencao_pct": 58.46,
+   "dur_media_s": 102,
    "compart": 1,
    "inscritos": 0
   }
@@ -1662,6 +1717,11 @@
     0
    ],
    "2026-12-16T15:06": [
+    46,
+    1,
+    0
+   ],
+   "2026-12-17T15:01": [
     46,
     1,
     0
@@ -1766,6 +1826,11 @@
     15,
     0,
     0
+   ],
+   "2026-12-17T15:01": [
+    15,
+    0,
+    0
    ]
   },
   "analytics": {
@@ -1864,6 +1929,11 @@
     0
    ],
    "2026-12-16T15:06": [
+    74,
+    1,
+    0
+   ],
+   "2026-12-17T15:01": [
     74,
     1,
     0
@@ -1973,12 +2043,17 @@
     8,
     1,
     0
+   ],
+   "2026-12-17T15:01": [
+    8,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 5,
-   "retencao_pct": 67.22,
-   "dur_media_s": 119,
+   "views": 8,
+   "retencao_pct": 35.46,
+   "dur_media_s": 63,
    "compart": 0,
    "inscritos": 0
   }
@@ -1987,23 +2062,23 @@
   "origem": [
    [
     "SHORTS",
-    720
+    723
    ],
    [
     "YT_SEARCH",
-    125
+    138
    ],
    [
     "YT_CHANNEL",
-    109
+    116
    ],
    [
     "SUBSCRIBER",
-    13
+    17
    ],
    [
     "PLAYLIST",
-    9
+    15
    ],
    [
     "NOTIFICATION",
@@ -2021,7 +2096,7 @@
   "buscas": [
    [
     "novela de dorama",
-    4
+    5
    ],
    [
     "novela de fruta",
@@ -2029,6 +2104,10 @@
    ],
    [
     "#historianarrada",
+    2
+   ],
+   [
+    "dorama brasileiro",
     2
    ],
    [
@@ -2048,7 +2127,7 @@
     2
    ],
    [
-    "dorama brasileiro",
+    "doramas brasileiro",
     1
    ],
    [
@@ -2084,7 +2163,7 @@
     1
    ]
   ],
-  "atualizado": "2026-12-16"
+  "atualizado": "2026-12-17"
  },
  "Nncd0JovDIM": {
   "ep": "ep06",
@@ -2172,10 +2251,15 @@
     6,
     1,
     0
+   ],
+   "2026-12-17T15:01": [
+    7,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 4,
+   "views": 6,
    "retencao_pct": 60.199999999999996,
    "dur_media_s": 4,
    "compart": 0,
@@ -2258,10 +2342,15 @@
     11,
     1,
     0
+   ],
+   "2026-12-17T15:01": [
+    11,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 8,
+   "views": 11,
    "retencao_pct": 65,
    "dur_media_s": 5,
    "compart": 0,
@@ -2334,10 +2423,15 @@
     4,
     0,
     0
+   ],
+   "2026-12-17T15:01": [
+    4,
+    0,
+    0
    ]
   },
   "analytics": {
-   "views": 2,
+   "views": 4,
    "retencao_pct": 0,
    "dur_media_s": 0,
    "compart": 0,
@@ -2410,12 +2504,17 @@
     59,
     5,
     2
+   ],
+   "2026-12-17T15:01": [
+    59,
+    5,
+    2
    ]
   },
   "analytics": {
-   "views": 44,
-   "retencao_pct": 48.58,
-   "dur_media_s": 79,
+   "views": 59,
+   "retencao_pct": 42.96,
+   "dur_media_s": 70,
    "compart": 0,
    "inscritos": 0
   }
@@ -2471,6 +2570,11 @@
     0,
     0,
     0
+   ],
+   "2026-12-17T15:01": [
+    0,
+    0,
+    0
    ]
   }
  },
@@ -2514,7 +2618,14 @@
    "#shorts",
    "#spoiler"
   ],
-  "live_at": "2026-12-17T12:00:00-03:00"
+  "live_at": "2026-12-17T12:00:00-03:00",
+  "snaps": {
+   "2026-12-17T15:01": [
+    0,
+    0,
+    0
+   ]
+  }
  },
  "5EvOk5mOAkk": {
   "ep": "ep07",
@@ -2820,5 +2931,47 @@
    "#spoiler"
   ],
   "live_at": "2026-12-29T12:00:00-03:00"
+ },
+ "j1CbxaFx47s": {
+  "ep": "ep09",
+  "kind": "t2",
+  "tagset": "frutas",
+  "title": "🚨 Alerta de spoiler — Ep. 9: Malas prontas no portão... e agora, Davi? #shorts",
+  "tags": [
+   "audiobook",
+   "coracao partido",
+   "despedida",
+   "dorama",
+   "dorama brasileiro",
+   "doramas",
+   "doramas de frutas",
+   "frutinovela",
+   "historia narrada",
+   "kdrama",
+   "novela",
+   "novela das frutas",
+   "novela de frutas",
+   "novelas de frutas",
+   "olhos verdes",
+   "periferia de sao paulo",
+   "primeiro amor",
+   "proximo episodio",
+   "romance",
+   "saudade",
+   "spoiler",
+   "teaser",
+   "web novela"
+  ],
+  "hashtags": [
+   "#dorama",
+   "#historianarrada",
+   "#kdrama",
+   "#novela",
+   "#novelasdasfrutas",
+   "#novelasdefrutas",
+   "#shorts",
+   "#spoiler"
+  ],
+  "live_at": "2026-12-31T12:00:00-03:00"
  }
 }
