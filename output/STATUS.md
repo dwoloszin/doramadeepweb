@@ -1,4 +1,4 @@
-# Andamento do Dorama — 17/12/2026 15:01
+# Andamento do Dorama — 19/12/2026 15:01
 
 | Ep | Título | Roteiro | Imagens | Voz + vídeo | Aprovado | Data | Já saiu |
 |---|---|---|---|---|---|---|---|
@@ -22,8 +22,8 @@
 
 ## Voz (ElevenLabs)
 
-- Limite mensal do Dorama: 24064 de 27000 usados em 12/2026 → 2936 livres
-- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 61583
+- Limite mensal do Dorama: 24225 de 27000 usados em 12/2026 → 2775 livres
+- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 60566
 - ep15: precisa ~6104 (com folga de 30%) → esperando crédito
 - ep16: precisa ~4764 (com folga de 30%) → esperando crédito
 - ep17: precisa ~4226 (com folga de 30%) → esperando crédito
