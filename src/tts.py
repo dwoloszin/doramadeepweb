@@ -258,8 +258,29 @@ def _eleven_group(who: str, texts: list[str], v: dict, model: str, cache: Path,
     return out
 
 
+def pending_chars(shots: list[dict], voices: dict, cache: Path, model: str) -> int:
+    """Caracteres que AINDA precisam ser pagos: mesmos grupos e mesma chave de cache do synth_shot."""
+    tot = 0
+    for sh in shots:
+        lines, i = sh.get("lines") or [], 0
+        while i < len(lines):
+            j = i
+            while j + 1 < len(lines) and lines[j + 1]["who"] == lines[i]["who"]:
+                j += 1
+            who, v = lines[i]["who"], voices[lines[i]["who"]]
+            if v.get("eleven"):
+                joined = " ".join(g["text"].strip() for g in lines[i:j + 1])
+                key = hashlib.sha1(json.dumps([joined, v.get("eleven"), model],
+                                              sort_keys=True).encode()).hexdigest()[:14]
+                if not all((cache / f"11_{who}_{key}.{x}").exists() for x in ("mp3", "json")):
+                    tot += len(joined)
+            i = j + 1
+    return tot
+
+
 def synth_shot(lines: list[dict], voices: dict, cache: Path, *, model: str = "eleven_v3",
-               provider: str = "elevenlabs", force: bool = False, max_gap: float = 0.45) -> list[Line]:
+               provider: str = "elevenlabs", force: bool = False, max_gap: float = 0.45,
+               fallback: bool = True) -> list[Line]:
     """Todas as falas de uma cena -> Line (na mesma ordem)."""
     cache.mkdir(parents=True, exist_ok=True)
     result: list[Line | None] = [None] * len(lines)
@@ -276,6 +297,8 @@ def synth_shot(lines: list[dict], voices: dict, cache: Path, *, model: str = "el
             try:
                 pieces = _eleven_group(who, [g["text"] for g in group], v, model, cache, force, max_gap)
             except elevenlabs.Unavailable as exc:
+                if not fallback:   # episodio: melhor esperar credito do que trocar a voz do personagem
+                    raise
                 print(f"  !! ElevenLabs indisponivel ({exc}) — usando voz RESERVA (edge-tts)")
         for k, g in enumerate(group):
             if pieces is None:

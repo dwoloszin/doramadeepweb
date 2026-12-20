@@ -44,16 +44,28 @@ def _run_ff(args: list[str], cwd: Path | None = None, timeout: int = 1800) -> No
 # --------------------------------------------------------------------------
 # 1) narracao + linha do tempo
 # --------------------------------------------------------------------------
-def plan(ep_id: str, cfg: Config, retake: set | None = None) -> dict:
-    retake = set(retake or ())
-    ep = episode(ep_id)
-    # Voz por episodio: `voices:` no epNN.yaml sobrescreve campos do config.yaml
-    # (ex.: o pensamento mais grave a partir do Ep. 7 sem mudar os episodios antigos).
+def episode_voices(ep: dict, cfg: Config) -> dict:
     voices = {k: dict(v) for k, v in cfg.get("voices").items()}
     for who, over in (ep.get("voices") or {}).items():
         base = voices.setdefault(who, {})
         for k, val in over.items():
             base[k] = {**base.get(k, {}), **val} if isinstance(val, dict) and isinstance(base.get(k), dict) else val
+    return voices
+
+
+def pending_voice(ep_id: str, cfg: Config) -> int:
+    """Creditos de FALA que faltam pagar neste episodio (0 = todas as vozes ja estao guardadas)."""
+    ep = episode(ep_id)
+    return tts.pending_chars(ep["shots"], episode_voices(ep, cfg), ROOT / "output" / ep_id / "_work" / "tts",
+                             cfg.get("tts.model", "eleven_v3"))
+
+
+def plan(ep_id: str, cfg: Config, retake: set | None = None) -> dict:
+    retake = set(retake or ())
+    ep = episode(ep_id)
+    # Voz por episodio: `voices:` no epNN.yaml sobrescreve campos do config.yaml
+    # (ex.: o pensamento mais grave a partir do Ep. 7 sem mudar os episodios antigos).
+    voices = episode_voices(ep, cfg)
     work = ROOT / "output" / ep_id / "_work"
     tsec = cfg.get("video.transition_seconds", {})
     lead_default = float(cfg.get("video.lead_in", 0.35))
@@ -71,7 +83,7 @@ def plan(ep_id: str, cfg: Config, retake: set | None = None) -> dict:
             spoken = tts.synth_shot(lns, voices, work / "tts", model=cfg.get("tts.model", "eleven_v3"),
                                     provider=cfg.get("tts.provider", "elevenlabs"),
                                     force=sh["id"] in retake,
-                                    max_gap=float(cfg.get("tts.max_gap", 0.45))) if lns else []
+                                    max_gap=float(cfg.get("tts.max_gap", 0.45)), fallback=False) if lns else []
             for ln, line in zip(lns, spoken):
                 item["lines"].append({"line": line, "offset": t})
                 t += line.duration + float(ln.get("pause", 0.3))
@@ -637,7 +649,7 @@ def build_audio(p: dict, cfg: Config, work: Path) -> tuple[Path, list[dict]]:
     script.write_text(";\n".join(filters), encoding="utf-8")
     out = work / "mix.wav"
     args = [a for inp in inputs for a in inp]
-    _run_ff(args + ["-filter_complex_script", str(script), "-map", "[aout]", "-ac", "2", str(out)])
+    _run_ff(args + ["-/filter_complex", str(script), "-map", "[aout]", "-ac", "2", str(out)])
     return out, timeline
 
 
@@ -729,7 +741,7 @@ def build(ep_id: str, *, only_audio: bool = False, retake: set | None = None) ->
     for c in clips:
         args += ["-i", str(c)]
     args += ["-i", str(mix)]
-    _run_ff(args + ["-filter_complex_script", str(script), "-map", "[vout]", "-map", f"{len(clips)}:a",
+    _run_ff(args + ["-/filter_complex", str(script), "-map", "[vout]", "-map", f"{len(clips)}:a",
                     "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
                     "-c:a", "aac", "-b:a", "192k", "-t", f"{p['total']:.3f}",
                     "-movflags", "+faststart", str(final)], cwd=ROOT)

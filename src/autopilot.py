@@ -93,8 +93,8 @@ def render_missing(dry: bool) -> None:
         from . import elevenlabs
         if not dry:
             media.pull_tts(ep)          # voz ja paga numa execucao anterior (que caiu no meio)
-        need = max(0.0, elevenlabs.estimate(epd) - elevenlabs.cached_chars(ROOT / "output" / ep / "_work" / "tts"))
-        ok, msg = elevenlabs.preflight(need, ep)   # consulta ANTES de qualquer chamada (so o que falta)
+        need = render.pending_voice(ep, cfg)       # exato: so as falas que ainda nao estao no cache
+        ok, msg = elevenlabs.preflight(need, ep) if need else (True, "")   # consulta ANTES de qualquer chamada
         if not ok:
             print(f"== {ep}: sem credito de voz suficiente — espera, sem gastar ({msg})")
             continue
