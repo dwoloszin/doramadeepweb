@@ -1,4 +1,4 @@
-# Andamento do Dorama — 20/12/2026 15:26
+# Andamento do Dorama — 21/12/2026 14:39
 
 | Ep | Título | Roteiro | Imagens | Voz + vídeo | Aprovado | Data | Já saiu |
 |---|---|---|---|---|---|---|---|
@@ -16,13 +16,13 @@
 | ep12 | A Carteira em Branco e o Caminho até Cumbica | ✅ | ✅ | ✅ | ✅ | 2027-01-24 | — |
 | ep13 | A Pergunta dos Dois Ônibus e a Primeira Grande Escolha | ✅ | ✅ | ✅ | ✅ | 2027-01-31 | — |
 | ep14 | O Uniforme Vermelho, as Luzes do Aeroporto e o Trajeto da Coragem | ✅ | ✅ | ✅ | ✅ | 2027-02-07 | — |
-| ep15 | O Tour pelo Gigante de Vidro, o Lugar Secreto da Chave e a Pista dos Sonhos | ✅ | ✅ | ✅ | — | — | — |
+| ep15 | O Tour pelo Gigante de Vidro, o Lugar Secreto da Chave e a Pista dos Sonhos | ✅ | ✅ | ✅ | ✅ | — | — |
 | ep16 | O Ronco da Kombi, a Prova Mais Temida e a Dupla da Noite | ✅ | ✅ | ✅ | — | — | — |
 | ep17 | A Noite das Ordens, a Torre de Refrigerante e os Vinte Quilômetros | ✅ | ✅ | ✅ | — | — | — |
 
 ## Voz (ElevenLabs)
 
-- Limite mensal do Dorama: 24225 de 27000 usados em 12/2026 → 2775 livres
-- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 60218
+- Limite mensal do Dorama: 25817 de 27000 usados em 12/2026 → 1183 livres
+- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 58271
 
 _Quando houver crédito, o GitHub Actions renderiza sozinho e abre uma issue “pronto para revisão”._
