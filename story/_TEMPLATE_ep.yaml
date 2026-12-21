@@ -11,7 +11,7 @@
 #   [ ] Transicao NAO e fala ("Corta." nao); a narracao conta o SENTIMENTO da virada
 #   [ ] Sonho -> realidade = card: shock (choque bem definido p/ a audiencia)
 #   [ ] "Baseado em fatos reais": linha no description/instagram_caption (80%) e no tiktok/teasers (curta)
-#   [ ] VARIAR o style do shock (shatter | wake | rewind | burn | glitch) — nao repetir o do ep anterior
+#   [ ] VARIAR o style do shock (shatter | bloom | rewind | burn | glitch; wake foi reprovado) — nao repetir o do ep anterior
 #   [ ] 1-2 GANCHOS com episodios anteriores (fato/objeto/frase ja contado, ex.: o alarme, a bicicleta
 #       das sulfites) — natural, sem forcar; incentiva a ver o episodio que perdeu
 #   [ ] Personagem novo (ou que ainda nao falou) TEM FALAS + voz propria (config.yaml -> voices)
@@ -52,7 +52,8 @@
 #    time        opcional: hora/luz desta cena (senao vale days.dN.time)
 #    visual      EM INGLES: enquadramento + acao + emocao (vai para o Gemini)
 #    motion      push_in | pull_out | pan_up | pan_down | pan_left | pan_right
-#    transition  como ENTRA: dissolve | fadeblack | fadewhite | flash | cut
+#    transition  como ENTRA: soft | blur | slide | slide_right (suaves, com sopro de ar) | dissolve | fadeblack | fadewhite
+#                SEM corte seco (cut) entre cenas: pedido do autor em 21/12
 #    music       troca a trilha daqui pra frente: dream | real | night | none
 #    ambience    opcional: troca o som de fundo ("..." em ingles) ou none
 #    ambience_db opcional: +/- dB do ambiente nesta cena
@@ -133,9 +134,9 @@ shots:
   # primeira da proxima. SEM fala; os sons abaixo contam a quebra.
   - id: s03b
     card: shock
-    style: wake                  # shatter | wake | rewind | burn | glitch (variar!)
+    style: bloom                 # shatter | bloom | rewind | burn | glitch (variar!)
     duration: 1.5
-    transition: cut
+    transition: soft
     music: none
     sfx:
       - {gen: "Vinyl record scratch, music abruptly stopping", at: 0.0, dur: 1.2, db: 2}
@@ -151,7 +152,7 @@ shots:
     visual: >-
       (EM INGLES) ...
     motion: pan_right
-    transition: cut              # entra seco depois do card: shock
+    transition: soft             # entra suave depois do card: shock
     music: real
     lines:
       - {who: narrador, text: "[sad] (o SENTIMENTO da virada, p/ quem so ouve)", pause: 0.35}

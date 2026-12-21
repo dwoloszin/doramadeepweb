@@ -1,6 +1,6 @@
 {
   "episode": "ep17",
-  "duration": 133.72,
+  "duration": 136.12,
   "video": "ep17.mp4",
   "srt": "ep17.srt",
   "audiobook": "ep17_audiobook.mp3",
@@ -43,76 +43,76 @@
     {
       "id": "s03",
       "start": 10.67,
-      "dur": 4.35
+      "dur": 4.53
     },
     {
       "id": "s04",
-      "start": 15.02,
+      "start": 15.19,
       "dur": 1.6
     },
     {
       "id": "s05",
-      "start": 16.62,
-      "dur": 11.3
+      "start": 16.79,
+      "dur": 12.0
     },
     {
       "id": "s06",
-      "start": 27.92,
-      "dur": 9.82
+      "start": 28.79,
+      "dur": 9.58
     },
     {
       "id": "s07",
-      "start": 37.74,
-      "dur": 3.94
+      "start": 38.37,
+      "dur": 4.05
     },
     {
       "id": "s08",
-      "start": 41.67,
-      "dur": 13.44
+      "start": 42.42,
+      "dur": 14.44
     },
     {
       "id": "s09",
-      "start": 55.11,
-      "dur": 10.72
+      "start": 56.86,
+      "dur": 10.89
     },
     {
       "id": "s10",
-      "start": 65.84,
-      "dur": 11.57
+      "start": 67.76,
+      "dur": 12.25
     },
     {
       "id": "s11",
-      "start": 77.41,
-      "dur": 5.39
+      "start": 80.01,
+      "dur": 5.27
     },
     {
       "id": "s12",
-      "start": 82.8,
-      "dur": 13.03
+      "start": 85.29,
+      "dur": 12.97
     },
     {
       "id": "s13",
-      "start": 95.83,
-      "dur": 3.37
+      "start": 98.26,
+      "dur": 3.48
     },
     {
       "id": "s14",
-      "start": 99.2,
-      "dur": 5.25
+      "start": 101.74,
+      "dur": 5.13
     },
     {
       "id": "s15",
-      "start": 104.45,
-      "dur": 17.56
+      "start": 106.87,
+      "dur": 17.67
     },
     {
       "id": "s16",
-      "start": 122.02,
-      "dur": 6.9
+      "start": 124.54,
+      "dur": 6.78
     },
     {
       "id": "s17",
-      "start": 128.91,
+      "start": 131.32,
       "dur": 4.8
     }
   ]

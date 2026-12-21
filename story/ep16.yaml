@@ -8,7 +8,7 @@
 #  Estrutura:
 #    ABERTURA  O DORAMA: Davi dorme e sonha que voa entre avioes de luz sobre a cidade
 #    titulo
-#    CHOQUE    card: shock style SHATTER (o ronco da Kombi estilhaca o sonho) — ep15 wake, ep14 glitch
+#    CHOQUE    card: shock style SHATTER (o ronco da Kombi estilhaca o sonho) — ep15 bloom, ep14 glitch
 #    EM CASA   acorda com a Kombi (GANCHO Ep. 7: a Kombi que vivia enguicando) -> o cheiro do almoco
 #              -> o almoco: "voces precisam ver!" (pai orgulhoso, mae preocupada com o sono)
 #    ESCOLA    ultimos meses do ensino medio; o ENEM (criado em 1998); Bruno: "ja sabe o que vai prestar?"
@@ -120,7 +120,7 @@ shots:
   # ---------------------------------------------------------------- CHOQUE (a Kombi estilhaca o sonho)
   - id: s04
     card: shock
-    style: shatter                 # ep12 burn, ep13 rewind, ep14 glitch, ep15 wake -> variar
+    style: shatter                 # ep12 burn, ep13 rewind, ep14 glitch, ep15 bloom -> variar
     duration: 1.6
     transition: cut
     music: none
@@ -141,7 +141,7 @@ shots:
       through the small barred window, the white roof of the old family VW
       Kombi van parking at the gate, a puff of smoke from its exhaust.
     motion: push_in
-    transition: cut
+    transition: soft
     music: real
     lines:
       - {who: narrador, text: "[Brazilian accent] [amused] Eu tinha deitado antes do sol nascer... [laughs] e só acordei com o ronco da velha Kombi. [playfully] A mesma que vivia enguiçando!", pause: 0.15}
@@ -158,7 +158,7 @@ shots:
       the air; soft visible wisps of warm aroma curl in under the door like
       in a cartoon.
     motion: push_in
-    transition: cut
+    transition: slide
     sfx:
       - {gen: "Garlic and onions sizzling in a pan in a nearby kitchen, a pressure cooker hissing", line: 0, dur: 6, db: -8}
     lines:
@@ -176,7 +176,7 @@ shots:
       in his plaid work shirt, just arrived, listen with plates of rice,
       beans and steak with onions in front of them.
     motion: push_in
-    transition: dissolve
+    transition: blur
     ambience: "Small family kitchen at lunch, cutlery on plates, a pressure cooker cooling, a radio low"
     lines:
       - {who: davi, text: "[Brazilian accent] [excited] Mãe, pai, vocês precisam ver! Uns aviões enormes, gente chique indo viajar... [proudly] e eu trabalho no lugar mais bonito de todo o aeroporto!", pause: 0.2}
@@ -192,7 +192,9 @@ shots:
       but looks at Davi with worried eyes, pushing the plate of food closer
       to him.
     motion: push_in
-    transition: cut
+    transition: soft
+    sfx:
+      - {gen: "A short playful comic pizzicato", after_line: 2, at: -1.2, dur: 2.0, db: -7}
     lines:
       - {who: pai, text: "[Brazilian accent] [proudly] Olha só... o meu filho, no aeroporto internacional!", pause: 0.15}
       - {who: mae, text: "[Brazilian accent] [worried] Bonito é... [softly] mas come direito, que você tá com uma cara de sono!", pause: 0.15}
@@ -210,7 +212,7 @@ shots:
       stares at a thick stapled practice exam booklet (no readable text) as
       if it were a monster; next to him Bruno leans over, curious.
     motion: push_in
-    transition: dissolve
+    transition: slide
     music: real
     lines:
       - {who: narrador, text: "[Brazilian accent] [warmly] Depois do almoço, escola. Meus últimos meses de ensino médio... [tense] e vinha aí a prova mais temida de todas: o ENEM.", pause: 0.2}
@@ -226,7 +228,7 @@ shots:
       school desk, a chewed pencil and an eraser beside it, a beam of
       afternoon light falling on it like a spotlight.
     motion: push_in
-    transition: dissolve
+    transition: soft
     lines:
       - {who: narrador, text: "[curious] O ENEM nasceu em 1998. [warmly] Pra um garoto da periferia como eu, era a única chance de uma faculdade pública... ou de uma bolsa integral numa particular.", pause: 0.2}
 
@@ -239,7 +241,9 @@ shots:
       Comic two-shot: Bruno asks with raised eyebrows; Davi answers with a
       nervous laugh, shrugging, both hands up, completely lost.
     motion: push_in
-    transition: cut
+    transition: soft
+    sfx:
+      - {gen: "Short comedic awkward pluck, two descending notes", after_line: 1, at: -0.4, dur: 1.5, db: -6}
     lines:
       - {who: amigo_escola, text: "[Brazilian accent] [curious] E aí, Davi? Já sabe o que vai prestar?", pause: 0.15}
       - {who: davi, text: "[Brazilian accent] [laughs nervously] Eu? Tô mais perdido que cego em tiroteio!", pause: 0.15}
@@ -258,12 +262,12 @@ shots:
       touches one of them; at the edge of the frame, his face lit by the lamp
       with a bittersweet half-smile. No readable words.
     motion: push_in
-    transition: dissolve
+    transition: blur
     sfx:
       - {gen: "A notebook page turning, a soft nostalgic piano note, crickets outside", line: 0, dur: 6, db: -8}
     lines:
       - {who: narrador, text: "[Brazilian accent] [softly] Jantei, estudei meia horinha...", pause: 0.1}
-      - {who: pensamento, text: "[Brazilian accent] [deep voice] [sadly] No canto do caderno, ainda tinha os corações daquela semana. [softly] Os olhos verdes estavam tão longe...", pause: 0.25}
+      - {who: pensamento, text: "[Brazilian accent] [softly] No canto do meu caderno ainda tinha os corações daquela semana. [softly] Os olhos verdes estavam tão longe...", pause: 0.25}
 
   - id: s13
     day: saida
@@ -277,11 +281,11 @@ shots:
       the old bicycle beside him, and looks at the dark road ahead with a
       determined face.
     motion: push_in
-    transition: cut
+    transition: slide
     sfx:
       - {gen: "A zipper closing, a bicycle kickstand flipping up, a bike bell ringing once", at: 0.2, dur: 3, db: -6}
     lines:
-      - {who: narrador, text: "[Brazilian accent] [determined] Um cochilo até as oito, o colete do meu pai... [suspenseful] e pé no pedal. Aquele, de verdade, seria o meu primeiro dia de trabalho.", pause: 0.25}
+      - {who: narrador, text: "[Brazilian accent] [determined] Uma soneca até as oito, o colete do meu pai... [suspenseful] e pé no pedal. Aquele, de verdade, seria o meu primeiro dia de trabalho.", pause: 0.25}
 
   # ---------------------------------------------------------------- A LOJA: as duplas
   - id: s14
@@ -298,8 +302,10 @@ shots:
       the edge of the group, a petite girl with copper-red hair under her
       visor is seen only from the side, half hidden.
     motion: pan_right
-    transition: dissolve
+    transition: blur
     ambience: "Fast-food counter at night, fryer timers, a register beeping, soft customer chatter"
+    sfx:
+      - {gen: "A short comic suspense sting", after_line: 2, at: -0.6, dur: 2.0, db: -7}
     lines:
       - {who: narrador, text: "[Brazilian accent] [calmly] Como de costume, o gerente reunia todo mundo pra distribuir os postos.", pause: 0.1}
       - {who: gerente, text: "[Brazilian accent] [firmly] Cada dupla na sua estação! Thiago, chapa. [playfully] Davi... balcão, com a Eva.", pause: 0.15}
@@ -319,7 +325,7 @@ shots:
       under the black visor; warm golden backlight glowing through her hair,
       floating sparkles and a soft lens flare, as if the world had stopped.
     motion: push_in
-    transition: dissolve
+    transition: soft
     music: none
     sfx:
       - {gen: "A dreamy romantic swell with a soft harp glissando and a single slow heartbeat", line: 0, dur: 6, db: -5}
@@ -337,8 +343,9 @@ shots:
       eyebrow raised; Davi, much taller, swallows hard, his dreamy smile
       melting.
     motion: push_in
-    transition: cut
+    transition: soft
     sfx:
+      - {gen: "Short comedic awkward pluck, two descending notes", after_line: 2, at: -0.2, dur: 1.5, db: -7}
       - {gen: "A vinyl record scratch stopping romantic music abruptly", at: 0.0, dur: 1.2, db: -2}
     lines:
       - {who: eva, text: "[Brazilian accent] [sternly] Você é o novato? [coldly] Então presta atenção, porque eu não vou repetir.", pause: 0.15}
@@ -359,7 +366,7 @@ shots:
       of trays, with the bright hall and the glass wall with the runway in
       the background.
     motion: pull_out
-    transition: dissolve
+    transition: slide
     music: none
     sfx:
       - {gen: "A suspenseful rising string pulse with a ticking clock, a fast-food kitchen in the background", line: 0, dur: 8, db: -5}

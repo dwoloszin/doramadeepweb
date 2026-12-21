@@ -258,9 +258,9 @@ def _eleven_group(who: str, texts: list[str], v: dict, model: str, cache: Path,
     return out
 
 
-def pending_chars(shots: list[dict], voices: dict, cache: Path, model: str) -> int:
-    """Caracteres que AINDA precisam ser pagos: mesmos grupos e mesma chave de cache do synth_shot."""
-    tot = 0
+def groups(shots: list[dict], voices: dict, cache: Path, model: str) -> list[dict]:
+    """Blocos de fala (mesma pessoa em sequencia) com o arquivo de cache: MESMA chave do _eleven_group."""
+    out = []
     for sh in shots:
         lines, i = sh.get("lines") or [], 0
         while i < len(lines):
@@ -272,10 +272,16 @@ def pending_chars(shots: list[dict], voices: dict, cache: Path, model: str) -> i
                 joined = " ".join(g["text"].strip() for g in lines[i:j + 1])
                 key = hashlib.sha1(json.dumps([joined, v.get("eleven"), model],
                                               sort_keys=True).encode()).hexdigest()[:14]
-                if not all((cache / f"11_{who}_{key}.{x}").exists() for x in ("mp3", "json")):
-                    tot += len(joined)
+                out.append({"shot": sh["id"], "who": who, "text": joined, "voice": v,
+                            "raw": cache / f"11_{who}_{key}.mp3"})
             i = j + 1
-    return tot
+    return out
+
+
+def pending_chars(shots: list[dict], voices: dict, cache: Path, model: str) -> int:
+    """Caracteres do ElevenLabs que AINDA precisam ser pagos (as vozes do Gemini nao contam)."""
+    return sum(len(g["text"]) for g in groups(shots, voices, cache, model)
+               if g["voice"]["eleven"].get("provider") != "gemini" and not (g["raw"].exists() and g["raw"].with_suffix(".json").exists()))
 
 
 def synth_shot(lines: list[dict], voices: dict, cache: Path, *, model: str = "eleven_v3",

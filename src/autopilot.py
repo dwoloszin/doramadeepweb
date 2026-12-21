@@ -109,6 +109,9 @@ def render_missing(dry: bool) -> None:
             print(f"  {ep}: imagens ainda no lote do Gemini — continua na proxima execucao")
             continue
         try:
+            from . import sotaque
+            render.plan(ep, cfg)          # grava as falas que faltam
+            sotaque.garantir(ep)          # portugues do BRASIL: regrava a fala com sotaque
             render.build(ep)
         except BaseException as exc:  # noqa: BLE001  caiu no meio: guarda a voz ja paga e segue
             print(f"  {ep}: render falhou ({exc}) — salvando o cache de voz para a proxima execucao")

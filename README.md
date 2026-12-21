@@ -61,7 +61,7 @@ Nada é publicado sem aprovação (ver "Publicação").
      congela e perde a cor, o vidro racha, a imagem estilhaça, entra um chiado
      de TV e a realidade bate na tela, estourada e tremendo. Os sons ficam em
      `sfx` (arranhão de disco, vidro, estática, impacto grave), com
-     `music: none`, e a cena seguinte entra com `transition: cut`.
+     `music: none`, e a cena seguinte entra com `transition: soft` (sem corte seco: `soft`, `blur`, `slide`, `slide_right`).
      A virada precisa ser inconfundível para quem assiste.
 4. **Voz dirigida.** Cada fala leva marcação de atuação (`[whispers]`,
    `[excited]`, `[sighs]`…). Comece com `[Brazilian accent]` as falas que
@@ -92,7 +92,9 @@ Nada é publicado sem aprovação (ver "Publicação").
 5. **Personagem em cena fala.** Personagem novo (ou que ainda não falou) ganha
    falas próprias e uma voz própria em `config.yaml → voices`. Diálogo deixa a
    história mais viva do que só a narração.
-   - **Escolha da voz:** gere a mesma fala, com `[Brazilian accent]`, em 3 a 5
+   - **Banco de vozes:** comece por `story/VOZES.md` (vozes aprovadas para reutilizar em
+     episódios distantes; a do Davi é exclusiva dele).
+   - **Escolha da voz nova:** gere a mesma fala, com `[Brazilian accent]`, em 3 a 5
      vozes do ElevenLabs. Mande cada amostra ao Gemini para ele ouvir e dar
      nota de 0 a 10 ao sotaque paulista nativo, e só use as vozes com nota 9 ou
      10. As amostras ficam em `output/amostras_voz/`.
@@ -111,7 +113,8 @@ Nada é publicado sem aprovação (ver "Publicação").
 | style | efeito | combina com |
 |---|---|---|
 | `shatter` (padrão) | o sonho racha e estilhaça como espelho | quebra brusca |
-| `wake` | pálpebras fecham sobre o sonho e abrem na realidade (piscar) | acordar de um sonho |
+| `bloom` | o sonho se desfaz em luz dourada e a realidade entra em foco | virada suave |
+| `wake` (reprovado em 21/12, não usar) | pálpebras fecham sobre o sonho e abrem na realidade (piscar) | acordar de um sonho |
 | `rewind` | fita VHS embolando, tela azul, realidade | tempo, lembrança, anos 90 |
 | `burn` | queima de filme, flash branco | calor, sol, avião, projeção |
 | `glitch` | o sonho vira pixels/blocos e se remonta | tecnologia, confusão |

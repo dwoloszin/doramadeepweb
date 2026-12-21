@@ -8,7 +8,7 @@
 #  Estrutura:
 #    ABERTURA  O DORAMA: o "Gigante de Vidro" — um salao de vidro sobre a pista, avioes como baleias de luz
 #    titulo
-#    CHOQUE    card: shock style WAKE (o deslumbramento "pisca" — o gerente estala os dedos: "Davi?")
+#    CHOQUE    card: shock style BLOOM (o sonho se desfaz em luz dourada, um estalo de dedos e a doca entra em foco)
 #    O TOUR    a doca de recebimento (logo seria funcao dele) -> o armario e o cadeado
 #              -> celular? coisa de adulto com dinheiro (1o celular do Brasil: 1990, no Rio)
 #              -> A CHAVE NA MEIA (o segredo que ninguem sabia)
@@ -92,17 +92,16 @@ shots:
     lines:
       - {who: pensamento, text: "[Brazilian accent] [deep voice] [softly] Na primeira noite, eu achei que tinha entrado dentro de um filme...", pause: 0.3}
 
-  # ---------------------------------------------------------------- CHOQUE (wake: ele "acorda")
+  # ---------------------------------------------------------------- CHOQUE (bloom: o sonho se desfaz em luz)
   - id: s04
     card: shock
-    style: wake                    # ep12 burn, ep13 rewind, ep14 glitch -> variar
-    duration: 1.6
-    transition: cut
+    style: bloom                   # suave: o sonho vira luz dourada e a doca entra em foco
+    duration: 2.0
+    transition: soft
     music: none
     sfx:
-      - {gen: "A sharp finger snap close to the ear", at: 0.25, dur: 1.0, db: 0}
-      - {gen: "A man's voice calling a name once, firm and friendly, airport background", at: 0.6, dur: 1.2, db: -6}
-      - {gen: "Deep soft cinematic boom", at: 1.0, dur: 2.5, db: -4}
+      - {gen: "Soft warm wind whoosh with a gentle shimmering chime", at: 0.0, dur: 3, db: -2}
+      - {gen: "A sharp finger snap close to the ear", at: 1.0, dur: 1.0, db: -5}
 
   # ---------------------------------------------------------------- O TOUR
   - id: s05
@@ -118,7 +117,7 @@ shots:
       perishable food next to a heavy metal service door, gesturing like a tour
       guide.
     motion: pan_right
-    transition: cut
+    transition: soft
     music: real
     lines:
       - {who: narrador, text: "[Brazilian accent] [warmly] O primeiro dia foi mais pra conhecer. O gerente, super hospitaleiro, me levou num tour por tudo.", pause: 0.15}
@@ -135,8 +134,9 @@ shots:
       glasses opens an empty grey metal locker and points inside; Davi in his red
       polo nods, attentive.
     motion: push_in
-    transition: cut
+    transition: slide
     sfx:
+      - {gen: "Short comedic awkward pluck, two descending notes", line: 1, at: 0.7, dur: 1.5, db: -6}
       - {gen: "A metal locker door opening with a squeak", at: 0.2, dur: 1.5, db: -6}
     lines:
       - {who: gerente, text: "[Brazilian accent] [friendly] Esse armário é seu. [calmly] Traz um cadeado amanhã pra guardar as suas coisas, tá?", pause: 0.2}
@@ -153,11 +153,11 @@ shots:
       sock, then pushes his foot back into his black work shoe, with a sly
       secret smile.
     motion: push_in
-    transition: cut
+    transition: blur
     sfx:
       - {gen: "Playful sneaky pizzicato, a tiny key jingle", line: 0, dur: 5, db: -8}
     lines:
-      - {who: pensamento, text: "[Brazilian accent] [deep voice] [amused] O meu único bem precioso era a bicicleta... [softly] a mesma das vinte folhas de sulfite. [amused] Então a chave do cadeado ia dentro da meia... e dentro do tênis!", pause: 0.15}
+      - {who: pensamento, text: "[Brazilian accent] [amused] O meu único bem precioso era a bicicleta... [softly] a mesma das vinte folhas de sulfite. [amused] Então a chave do cadeado ia dentro da meia... e dentro do tênis!", pause: 0.15}
       - {who: narrador, text: "[laughs] Lugar mais seguro não existia. Ninguém sabia dessa história... [playfully] agora vocês sabem!", pause: 0.25}
 
   # ---------------------------------------------------------------- O SALAO
@@ -176,7 +176,7 @@ shots:
       and giant airplanes; the manager walks Davi (red polo) through it, both
       small in the frame.
     motion: pull_out
-    transition: dissolve
+    transition: slide
     ambience: "Big restaurant hall inside an airport at night, soft chatter, trays, jets on the runway beyond the glass"
     lines:
       - {who: gerente, text: "[Brazilian accent] [proudly] E esse é o nosso salão, Davi: uma das maiores lojas do aeroporto!", pause: 0.15}
@@ -195,7 +195,7 @@ shots:
       kneels beside him; other customers at tables also look out at the runway.
       The airplane is plain white with NO airline name, NO logos, NO text.
     motion: push_in
-    transition: cut
+    transition: soft
     sfx:
       - {gen: "A huge jet engine spooling up on a runway outside a glass wall, muffled", line: 0, dur: 6, db: -8}
     lines:
@@ -213,9 +213,9 @@ shots:
       the window, lights blinking, its reflection on the wet runway. No logos,
       no readable text on the plane.
     motion: pan_right
-    transition: dissolve
+    transition: soft
     lines:
-      - {who: narrador, text: "[Brazilian accent] [amazed] O Boeing 747, a Rainha dos Céus, tem uns setenta metros. [playfully] Quase quatro salões daquele, um atrás do outro!", pause: 0.2}
+      - {who: narrador, text: "[Brazilian accent] [amazed] O Boeing sete quatro sete, a Rainha dos Céus, tem uns setenta metros. [playfully] Quase quatro salões daquele, um atrás do outro!", pause: 0.2}
 
   - id: s12
     day: noite
@@ -229,7 +229,7 @@ shots:
       runway beyond fading in a gentle mist, warm sepia tones, like a memory
       slowly fading.
     motion: pull_out
-    transition: dissolve
+    transition: blur
     sfx:
       - {gen: "A soft nostalgic piano phrase, bittersweet", line: 0, dur: 8, db: -6}
     lines:
@@ -258,8 +258,11 @@ shots:
       tickets on a rail and racks of fresh burger buns. Plain packaging, no
       logos, no other staff.
     motion: push_in
-    transition: cut
+    transition: slide
     music: real
+    sfx:
+      - {gen: "A short comic boing sound and a sudden musical stop", line: 1, at: 0.1, dur: 1.2, db: -7}
+      - {gen: "Playful curious pizzicato strings, light comedy", line: 2, dur: 8, db: -9}
     lines:
       - {who: colega, text: "[Brazilian accent] [laughing] Bem-vindo ao paraíso, novato! [proudly] Aqui no balcão a gente trabalha sentado!", pause: 0.15}
       - {who: davi, text: "[Brazilian accent] [laughs] Sentado?! Achei que tinha errado de emprego!", pause: 0.15}
@@ -276,8 +279,9 @@ shots:
       coins, swallowing hard, a drop of sweat on his temple; behind him, out of
       focus, the heat lamps of the pass-through and stacked burger buns.
     motion: push_in
-    transition: cut
+    transition: blur
     sfx:
+      - {gen: "A comic dramatic orchestra hit", word: "assustador", at: 0.5, dur: 1.5, db: -5}
       - {gen: "A cash register drawer springing open with a bell, coins rattling, a tense low note", at: 0.0, dur: 3, db: -6}
     lines:
       - {who: pensamento, text: "[Brazilian accent] [deep voice] [tense] Pra mim, era o lugar mais assustador. [firmly] Não pelos clientes... mas pelo caixa: muito dinheiro passando pelas minhas mãos.", pause: 0.2}
@@ -296,8 +300,9 @@ shots:
       pours out over the floor; Davi in his red polo instinctively hugs his own
       arms, eyebrows up; frosted boxes on steel shelves inside.
     motion: push_in
-    transition: dissolve
+    transition: slide
     sfx:
+      - {gen: "A short playful comic pizzicato", after_line: 0, at: -1.6, dur: 2, db: -6}
       - {gen: "A heavy insulated freezer door unlatching and opening, icy air hissing, compressor humming", at: 0.0, dur: 4, db: -4}
     lines:
       - {who: gerente, text: "[Brazilian accent] [calmly] Aqui são as câmaras: uma resfriada... e essa, a dezoito graus abaixo de zero. [laughs] Não fica muito tempo aí dentro, hein!", pause: 0.2}
@@ -317,7 +322,7 @@ shots:
       the long grill steaming, racks of burger buns, the order-ticket rail and
       orange heat lamps glowing.
     motion: push_in
-    transition: dissolve
+    transition: soft
     music: none
     sfx:
       - {gen: "A suspenseful rising string pulse, a grill sizzling behind closed doors", line: 0, dur: 12, db: -5}
@@ -344,7 +349,7 @@ shots:
       frozen, staring at her, lips slightly parted, holding a tray that is
       about to tilt. Tiny warm sparkles float in the steam between them.
     motion: push_in
-    transition: dissolve
+    transition: blur
     music: none
     sfx:
       - {gen: "A soft romantic music-box chime with a single slow heartbeat, kitchen sounds fading away", line: 0, dur: 9, db: -6}

@@ -236,6 +236,9 @@ def words_from_alignment(text: str, al: dict) -> tuple[list[tuple[str, float, fl
 
 def synthesize(text: str, out: Path, v: dict, model: str) -> list[tuple[str, float, float, int]]:
     """Gera `out` (mp3) e devolve as palavras com tempos. Levanta Unavailable."""
+    if v["eleven"].get("provider") == "gemini":       # voz do Gemini TTS (Eva): nao gasta ElevenLabs
+        from . import gemini_tts
+        return gemini_tts.synthesize(text, out, v)
     pool = _Pool()
     keys = pool.usable()
     if not keys:

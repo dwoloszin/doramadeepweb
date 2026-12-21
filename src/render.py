@@ -11,6 +11,7 @@ import json
 import math
 import random
 import subprocess
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from PIL import Image
@@ -20,7 +21,10 @@ from .config import FONTS, ROOT, Config, load_config
 from .story import bible, episode
 
 XFADE = {"dissolve": "fade", "fadeblack": "fadeblack", "fadewhite": "fadewhite",
-         "flash": "fadewhite", "cut": "fade"}
+         "flash": "fadewhite", "cut": "fade",
+         # SUAVES (21/12, pedido do autor: nada de corte seco): imagem + um sopro de ar baixinho
+         "soft": "fade", "blur": "hblur", "slide": "smoothleft", "slide_right": "smoothright"}
+SOFT = ("soft", "blur", "slide", "slide_right")
 
 GRADE = {
     # dourado, leve bloom (sonho)
@@ -204,12 +208,14 @@ def _still(src: Path, motion: str, p: float, look: str, out: Path, cfg: Config) 
     return Image.open(out).convert("RGB")
 
 
-SHOCK_STYLES = ("shatter", "wake", "rewind", "burn", "glitch")
+SHOCK_STYLES = ("shatter", "bloom", "wake", "rewind", "burn", "glitch")
 
 
 def _shock_alt(style: str, a: Image.Image, b: Image.Image, t: float, dur: float, f: int,
                W: int, H: int, rng: random.Random, zoom, chroma) -> Image.Image:
     """Estilos extras de choque de realidade (o padrao 'shatter' = espelho estilhacado).
+      bloom  — SUAVE: o sonho se desfaz em luz dourada e a realidade entra em foco (no lugar do wake,
+               reprovado pelo autor em 21/12)
       wake   — piscar/acordar: palpebras fecham sobre o sonho borrado e abrem na realidade
       rewind — fita VHS embolando: faixas de tracking, cor vazando, tela azul, realidade
       burn   — queima de filme: superexposicao, buracos queimando, flash branco, realidade
@@ -217,6 +223,25 @@ def _shock_alt(style: str, a: Image.Image, b: Image.Image, t: float, dur: float,
     import numpy as np
     from PIL import ImageDraw, ImageEnhance, ImageFilter
     q = t / max(dur, 1e-3)
+    if style == "bloom":
+        ease = lambda x: (lambda c: c * c * (3 - 2 * c))(max(0.0, min(1.0, x)))  # noqa: E731
+        up, down = ease(q / 0.48), ease((q - 0.48) / 0.52)
+        src, z, blur, luz = ((a, 1 + 0.14 * up, 26 * up, up ** 1.6) if q < 0.48 else
+                             (b, 1 + 0.10 * (1 - down), 26 * (1 - down), (1 - down) ** 1.6))
+        fr = zoom(src, z)
+        if blur > 0.4:                      # desfoque em meia resolucao: igual aos olhos, 4x mais rapido
+            fr = (fr.resize((W // 2, H // 2), Image.BILINEAR).filter(ImageFilter.GaussianBlur(blur / 2))
+                  .resize((W, H), Image.BILINEAR))
+        pr, dots = random.Random(7), Image.new("L", (W // 4, H // 4), 0)
+        d = ImageDraw.Draw(dots)
+        for _ in range(70):                 # poeira de luz subindo
+            x, y, r, sp = pr.uniform(0, W / 4), pr.uniform(0, H / 4), pr.uniform(1, 4), pr.uniform(40, 130)
+            y = (y - sp * t) % (H / 4)
+            d.ellipse((x - r, y - r, x + r, y + r), fill=pr.randrange(120, 255))
+        k = math.sin(math.pi * max(0.0, min(1.0, q))) ** 0.8
+        dots = dots.filter(ImageFilter.GaussianBlur(1.5)).resize((W, H), Image.BILINEAR).point(lambda v: int(v * k))
+        fr.paste(Image.new("RGB", (W, H), (255, 226, 160)), (0, 0), dots)
+        return Image.blend(fr, Image.new("RGB", (W, H), (255, 214, 138)), 0.94 * luz)
     if style == "wake":
         # abertura das palpebras ao longo do tempo (1 = aberto, 0 = fechado)
         keys = [(0.0, 1.0), (0.30, 0.0), (0.42, 0.0), (0.58, 0.55), (0.68, 0.08), (0.80, 0.0), (1.0, 1.0)]
@@ -439,6 +464,8 @@ SFX_EXPR = {
               "highpass=f=700,lowpass=f=6000,aecho=0.8:0.5:60:0.25,volume=0.55"),
     # despertador digital
     "alarm": ("0.32*sin(2*PI*1760*t)*lt(mod(t,0.24),0.11)*lt(mod(t,1.0),0.62)", "volume=0.9"),
+    # sopro de ar das transicoes suaves (sobe e desce, sem impacto)
+    "breath": ("random(0)*pow(sin(PI*t/0.9),2)", "highpass=f=350,lowpass=f=2600,volume=0.10"),
     # estatica do corte
     "glitch": ("random(0)*exp(-7*t)", "bandpass=f=2500:w=3000,volume=0.6"),
 }
@@ -563,6 +590,11 @@ def build_audio(p: dict, cfg: Config, work: Path) -> tuple[Path, list[dict]]:
     # efeitos
     sfx_lufs = float(cfg.get("sfx.lufs", -24))
     for it in p["shots"]:
+        if it["shot"].get("transition") in SOFT:
+            k = add_input(["-i", str(_sfx_file("breath", 0.9, work))])
+            ms = int(max(0, it["start"] + it["c_in"] / 2 - 0.45) * 1000)
+            filters.append(f"[{k}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms}[s{k}]")
+            sfx_lbl.append(f"[s{k}]")
         for spec in it["shot"].get("sfx", []) or []:
             S = it["start"]
             name = spec if isinstance(spec, str) else spec.get("name", "gen")
@@ -693,8 +725,7 @@ def build(ep_id: str, *, only_audio: bool = False, retake: set | None = None) ->
         return {"audio": mix}
 
     print("[4/5] clipes (camera + cor)")
-    clips, lens = [], []
-    for it in p["shots"]:
+    def make_clip(it: dict) -> Path:
         sh = it["shot"]
         L = it["dur"] + it["c_out"]
         out = clips_dir / f"{sh['id']}.mp4"
@@ -719,8 +750,10 @@ def build(ep_id: str, *, only_audio: bool = False, retake: set | None = None) ->
                         glitch=any((x if isinstance(x, str) else x.get("name")) == "glitch"
                                    for x in (sh.get("sfx") or [])))
         print(f"      {sh['id']}  {L:5.2f}s")
-        clips.append(out)
-        lens.append(L)
+        return out
+
+    with ThreadPoolExecutor(int(cfg.get("video.clip_workers", 3))) as ex:   # clipes independentes
+        clips = list(ex.map(make_clip, p["shots"]))
 
     print("[5/5] montagem final + legendas queimadas")
     filters, prev = [], "[0:v]"

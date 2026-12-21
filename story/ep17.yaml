@@ -112,12 +112,12 @@ shots:
   # ---------------------------------------------------------------- CHOQUE (rewind)
   - id: s04
     card: shock
-    style: rewind                  # ep15 wake, ep16 shatter -> variar
+    style: rewind                  # ep15 bloom, ep16 shatter -> variar
     duration: 1.6
     transition: cut
     music: none
     sfx:
-      - {gen: "A tape rewinding fast with a squeal, then a young woman shouting a name sharply", at: 0.1, dur: 2.0, db: -2}
+      - {gen: "A VHS tape rewinding fast with a high-pitched squeal and mechanical clunk", at: 0.1, dur: 1.4, db: -2}
       - {gen: "Deep soft cinematic boom", at: 1.0, dur: 2.5, db: -4}
 
   # ---------------------------------------------------------------- AS ORDENS
@@ -134,7 +134,9 @@ shots:
       orders; Davi runs with a cleaning cloth in one hand and a stack of cups
       in the other, sweating, confused.
     motion: pan_right
-    transition: cut
+    transition: soft
+    sfx:
+      - {gen: "Fast comedic cleaning montage: broom sweeping, blankets flapping, books stacked, quick", line: 1, dur: 5.0, db: -10}
     lines:
       - {who: eva, text: "[Brazilian accent] [sternly] Limpa ali! [quickly] Pega aquilo! [impatiently] Confere os pedidos!", pause: 0.15}
       - {who: davi, text: "[Brazilian accent] [panting] Sim, Eva! Já vou, Eva!", pause: 0.15}
@@ -151,7 +153,7 @@ shots:
       hands, a bead of sweat; Eva stands over him with arms crossed tapping
       her foot. Plain machine and boxes, no logos, no readable text.
     motion: push_in
-    transition: cut
+    transition: slide
     sfx:
       - {gen: "A soda fountain hissing, carbonated water fizzing, a syrup line connector clicking", line: 0, dur: 5, db: -8}
     lines:
@@ -170,7 +172,9 @@ shots:
       across the counter, out of focus, a traveler holds a rolling suitcase
       and a boarding pass, glancing at his watch.
     motion: push_in
-    transition: cut
+    transition: blur
+    sfx:
+      - {gen: "A short playful comic pizzicato", after_line: 0, at: -1.5, dur: 2.0, db: -8}
     lines:
       - {who: pensamento, text: "[Brazilian accent] [deep voice] [proudly] Pedido montado, bandejinha caprichada...", pause: 0.15}
 
@@ -186,7 +190,7 @@ shots:
       her shoulder, blurred and much taller, Davi shrinks with an
       embarrassed grimace.
     motion: push_in
-    transition: cut
+    transition: soft
     sfx:
       - {gen: "A comic dramatic orchestra hit", at: 0.0, dur: 1.5, db: -6}
     lines:
@@ -209,7 +213,9 @@ shots:
       looks sideways at him with a deadpan, exhausted face. Wrapped burgers
       under orange heat lamps behind them, kitchen steam, background blurred.
     motion: push_in
-    transition: cut
+    transition: slide
+    sfx:
+      - {gen: "A short comic suspense sting", after_line: 1, at: -0.4, dur: 2.0, db: -7}
     lines:
       - {who: colega, text: "[Brazilian accent] [whispers] [laughing] E aí, novato... ainda acha que é o paraíso?", pause: 0.15}
       - {who: colega, text: "[playfully] Relaxa, ela é assim com todo novato. [whispers] O último durou três dias.", pause: 0.15}
@@ -227,8 +233,10 @@ shots:
       the counter, points at a spot he missed; through the glass wall, a
       dark runway with a single plane's blinking lights.
     motion: pull_out
-    transition: dissolve
+    transition: blur
     ambience: "Empty restaurant at 4 AM, a mop squeaking, a refrigerator humming, a distant jet"
+    sfx:
+      - {gen: "Short comedic awkward pluck, two descending notes", after_line: 1, at: -0.1, dur: 1.5, db: -7}
     lines:
       - {who: narrador, text: "[Brazilian accent] [curious] Sabia que entre três e cinco da manhã o corpo chega no ponto mais baixo de energia? [tired] É a hora mais difícil de quem trabalha à noite.", pause: 0.15}
       - {who: eva, text: "[Brazilian accent] [sternly] Davi! Ali no canto ainda tá sujo!", pause: 0.2}
@@ -247,7 +255,7 @@ shots:
       bicycle, shoulders slumped, eyes half closed, while a plane takes off
       into the orange sky behind him.
     motion: pull_out
-    transition: dissolve
+    transition: soft
     lines:
       - {who: narrador, text: "[Brazilian accent] [tired] Com o sol raiando, eu tava mais cansado do que nos dias de carregar caixa com o meu pai.", pause: 0.2}
 
@@ -263,7 +271,7 @@ shots:
       light, trucks passing, his head hanging, a long road ahead into the
       morning mist.
     motion: pan_right
-    transition: dissolve
+    transition: slide
     sfx:
       - {gen: "A tired bicycle chain clicking slowly, trucks passing on a highway at dawn", line: 0, dur: 6, db: -8}
     lines:
@@ -281,7 +289,7 @@ shots:
       clothes and shoes, one arm hanging off the side, the reflective vest
       half off, a backpack dropped on the floor, mouth open, deeply asleep.
     motion: push_in
-    transition: cut
+    transition: blur
     sfx:
       - {gen: "A body flopping onto an old spring mattress, then deep snoring", at: 0.2, dur: 4, db: -6}
     lines:
@@ -297,7 +305,7 @@ shots:
       the sleeping boy with soft eyes, gently pulls the blanket over him and
       closes the curtain, letting him sleep.
     motion: push_in
-    transition: dissolve
+    transition: soft
     lines:
       - {who: narrador, text: "[Brazilian accent] [warmly] A minha mãe viu o meu estado... [softly] e me deixou dormir.", pause: 0.2}
 
@@ -311,7 +319,7 @@ shots:
       the bed and gently shakes Davi's shoulder with a worried face; Davi
       opens one swollen eye, confused, a pillow crease on his cheek.
     motion: push_in
-    transition: cut
+    transition: soft
     lines:
       - {who: mae, text: "[Brazilian accent] [worried] Davi? Filho, acorda... [softly] já são quatro da tarde! Tá tudo bem?", pause: 0.15}
       - {who: davi, text: "[Brazilian accent] [sleepily] Tô, mãe... [yawns] sonhei que tava montando bandeja a noite inteira.", pause: 0.2}
@@ -328,7 +336,7 @@ shots:
       work polo and black visor hanging on the back of a chair, golden dust
       floating in the late light, a long sigh on his face.
     motion: push_in
-    transition: dissolve
+    transition: blur
     music: none
     sfx:
       - {gen: "A suspenseful low string pulse with a distant grill sizzling, fading in", line: 0, dur: 10, db: -5}
