@@ -1,32 +1,32 @@
 # Desempenho no YouTube (considerando o tempo no ar)
 
-_Atualizado: 21/12/2026 14:39. Para comparar vídeos de idades diferentes use as colunas D1/D3/D7 (números com 1, 3 e 7 dias no ar; — = sem foto naquela idade) ou as taxas por dia. Engajamento = (likes + comentários) ÷ views._
+_Atualizado: 22/12/2026 15:00. Para comparar vídeos de idades diferentes use as colunas D1/D3/D7 (números com 1, 3 e 7 dias no ar; — = sem foto naquela idade) ou as taxas por dia. Engajamento = (likes + comentários) ÷ views._
 
 | Ep | Tipo | Hashtags | No ar | Views | Likes | Coment. | Views/dia | Likes/dia | Engaj. | Views D1/D3/D7 | Likes D1/D3/D7 | Engaj. D3 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ep01 | episodio | base | 39.0 d | 148 | 5 | 1 | 4 | 0.1 | 4.1% | — / — / — | — / — / — | — |
-| ep02 | episodio | base | 36.0 d | 103 | 4 | 0 | 3 | 0.1 | 3.9% | — / — / 82 | — / — / 3 | — |
-| ep02 | t3 | base | 36.8 d | 65 | 3 | 0 | 2 | 0.1 | 4.6% | — / — / — | — / — / — | — |
-| ep03 | episodio | base | 29.0 d | 123 | 12 | 2 | 4 | 0.4 | 11.4% | 100 / 110 / 116 | 9 / 10 / 12 | 10.0% |
-| ep03 | t1 | base | 34.0 d | 39 | 2 | 0 | 1 | 0.1 | 5.1% | — / — / 32 | — / — / 1 | — |
-| ep03 | t2 | base | 32.0 d | 41 | 1 | 0 | 1 | 0.0 | 2.4% | — / 39 / 39 | — / 1 / 1 | 2.6% |
-| ep03 | t3 | base | 30.0 d | 61 | 3 | 0 | 2 | 0.1 | 4.9% | 38 / 53 / 58 | 2 / 2 / 3 | 3.8% |
-| ep04 | episodio | frutas | 22.0 d | 53 | 6 | 1 | 2 | 0.3 | 13.2% | 37 / — / — | 4 / — / — | — |
-| ep04 | t1 | frutas | 27.0 d | 36 | 2 | 1 | 1 | 0.1 | 8.3% | 23 / 29 / 29 | 1 / 2 / 2 | 10.3% |
-| ep04 | t2 | frutas | 25.0 d | 112 | 1 | 0 | 4 | 0.0 | 0.9% | 102 / 103 / — | 0 / 0 / — | 0.0% |
-| ep04 | t3 | frutas | 23.0 d | 14 | 1 | 0 | 1 | 0.0 | 7.1% | 3 / 4 / — | 0 / 0 / — | 0.0% |
-| ep05 | episodio | frutas | 15.0 d | 8 | 1 | 0 | 1 | 0.1 | 12.5% | 3 / 5 / 5 | 1 / 1 / 1 | 20.0% |
-| ep05 | t1 | frutas | 20.0 d | 46 | 1 | 0 | 2 | 0.1 | 2.2% | — / — / 46 | — / — / 1 | — |
-| ep05 | t2 | frutas | 18.0 d | 15 | 0 | 0 | 1 | 0.0 | 0.0% | — / — / 15 | — / — / 0 | — |
-| ep05 | t3 | frutas | 16.0 d | 74 | 1 | 0 | 5 | 0.1 | 1.4% | — / 71 / 73 | — / 1 / 1 | 1.4% |
-| ep06 | episodio | frutas | 8.0 d | 59 | 5 | 2 | 7 | 0.6 | 11.9% | 46 / 59 / 59 | 3 / 5 / 5 | 11.9% |
-| ep06 | t1 | frutas | 13.0 d | 7 | 1 | 0 | 1 | 0.1 | 14.3% | 2 / 4 / 6 | 0 / 1 / 1 | 25.0% |
-| ep06 | t2 | frutas | 11.0 d | 11 | 1 | 0 | 1 | 0.1 | 9.1% | 8 / 8 / 11 | 1 / 1 / 1 | 12.5% |
-| ep06 | t3 | frutas | 9.0 d | 4 | 0 | 0 | 0 | 0.0 | 0.0% | 0 / 4 / 4 | 0 / 0 / 0 | 0.0% |
-| ep07 | episodio | frutas | 1.0 d | 7 | 0 | 0 | 7 | 0.0 | 0.0% | — / — / — | — / — / — | — |
-| ep07 | t1 | frutas | 6.0 d | 0 | 0 | 0 | 0 | 0.0 | — | 0 / — / — | 0 / — / — | — |
-| ep07 | t2 | frutas | 4.0 d | 6 | 0 | 0 | 2 | 0.0 | 0.0% | — / 6 / — | — / 0 / — | 0.0% |
-| ep07 | t3 | frutas | 2.0 d | 23 | 0 | 0 | 12 | 0.0 | 0.0% | 22 / — / — | 0 / — / — | — |
+| ep01 | episodio | base | 40.0 d | 149 | 5 | 1 | 4 | 0.1 | 4.0% | — / — / — | — / — / — | — |
+| ep02 | episodio | base | 37.0 d | 104 | 4 | 0 | 3 | 0.1 | 3.8% | — / — / 82 | — / — / 3 | — |
+| ep02 | t3 | base | 37.8 d | 65 | 3 | 0 | 2 | 0.1 | 4.6% | — / — / — | — / — / — | — |
+| ep03 | episodio | base | 30.0 d | 123 | 12 | 2 | 4 | 0.4 | 11.4% | 100 / 110 / 116 | 9 / 10 / 12 | 10.0% |
+| ep03 | t1 | base | 35.0 d | 39 | 2 | 0 | 1 | 0.1 | 5.1% | — / — / 32 | — / — / 1 | — |
+| ep03 | t2 | base | 33.0 d | 41 | 1 | 0 | 1 | 0.0 | 2.4% | — / 39 / 39 | — / 1 / 1 | 2.6% |
+| ep03 | t3 | base | 31.0 d | 61 | 3 | 0 | 2 | 0.1 | 4.9% | 38 / 53 / 58 | 2 / 2 / 3 | 3.8% |
+| ep04 | episodio | frutas | 23.0 d | 54 | 6 | 1 | 2 | 0.3 | 13.0% | 37 / — / — | 4 / — / — | — |
+| ep04 | t1 | frutas | 28.0 d | 36 | 2 | 1 | 1 | 0.1 | 8.3% | 23 / 29 / 29 | 1 / 2 / 2 | 10.3% |
+| ep04 | t2 | frutas | 26.0 d | 112 | 1 | 0 | 4 | 0.0 | 0.9% | 102 / 103 / — | 0 / 0 / — | 0.0% |
+| ep04 | t3 | frutas | 24.0 d | 14 | 1 | 0 | 1 | 0.0 | 7.1% | 3 / 4 / — | 0 / 0 / — | 0.0% |
+| ep05 | episodio | frutas | 16.0 d | 9 | 1 | 0 | 1 | 0.1 | 11.1% | 3 / 5 / 5 | 1 / 1 / 1 | 20.0% |
+| ep05 | t1 | frutas | 21.0 d | 46 | 1 | 0 | 2 | 0.0 | 2.2% | — / — / 46 | — / — / 1 | — |
+| ep05 | t2 | frutas | 19.0 d | 15 | 0 | 0 | 1 | 0.0 | 0.0% | — / — / 15 | — / — / 0 | — |
+| ep05 | t3 | frutas | 17.0 d | 74 | 1 | 0 | 4 | 0.1 | 1.4% | — / 71 / 73 | — / 1 / 1 | 1.4% |
+| ep06 | episodio | frutas | 9.0 d | 60 | 5 | 2 | 7 | 0.6 | 11.7% | 46 / 59 / 59 | 3 / 5 / 5 | 11.9% |
+| ep06 | t1 | frutas | 14.0 d | 7 | 1 | 0 | 0 | 0.1 | 14.3% | 2 / 4 / 6 | 0 / 1 / 1 | 25.0% |
+| ep06 | t2 | frutas | 12.0 d | 11 | 1 | 0 | 1 | 0.1 | 9.1% | 8 / 8 / 11 | 1 / 1 / 1 | 12.5% |
+| ep06 | t3 | frutas | 10.0 d | 4 | 0 | 0 | 0 | 0.0 | 0.0% | 0 / 4 / 4 | 0 / 0 / 0 | 0.0% |
+| ep07 | episodio | frutas | 2.0 d | 8 | 0 | 0 | 4 | 0.0 | 0.0% | — / — / — | — / — / — | — |
+| ep07 | t1 | frutas | 7.0 d | 0 | 0 | 0 | 0 | 0.0 | — | 0 / — / 0 | 0 / — / 0 | — |
+| ep07 | t2 | frutas | 5.0 d | 6 | 0 | 0 | 1 | 0.0 | 0.0% | — / 6 / — | — / 0 / — | 0.0% |
+| ep07 | t3 | frutas | 3.0 d | 23 | 0 | 0 | 8 | 0.0 | 0.0% | 22 / 23 / — | 0 / 0 / — | 0.0% |
 
 ## Média por conjunto de hashtags (mesma idade: 3 dias no ar)
 
@@ -35,7 +35,7 @@ _Atualizado: 21/12/2026 14:39. Para comparar vídeos de idades diferentes use as
 | base | episodio | 1 | 110 | 10.0 | 1.0 | 10.0% |
 | base | teaser | 2 | 46 | 1.5 | 0.0 | 3.3% |
 | frutas | episodio | 2 | 32 | 3.0 | 1.0 | 12.5% |
-| frutas | teaser | 8 | 29 | 0.6 | 0.1 | 2.6% |
+| frutas | teaser | 9 | 28 | 0.6 | 0.1 | 2.4% |
 
 ## Retenção e crescimento (YouTube Analytics, atraso de ~2 dias)
 
@@ -63,11 +63,12 @@ _Retenção = % média do vídeo que a pessoa assiste (no Shorts é o que mais p
 | ep06 | t2 | 11 | 65% | 5s | 0 | 0 |
 | ep06 | t3 | 4 | 0% | 0s | 0 | 0 |
 | ep07 | t2 | 6 | 0% | 0s | 0 | 0 |
+| ep07 | t3 | 22 | 95% | 10s | 0 | 0 |
 
 ## De onde vêm as views (canal todo)
 
-- feed do Shorts: 729
-- busca do YouTube: 140
+- feed do Shorts: 742
+- busca do YouTube: 150
 - página do canal: 116
 - inscritos: 16
 - playlist: 15
@@ -75,6 +76,7 @@ _Retenção = % média do vídeo que a pessoa assiste (no Shorts é o que mais p
 
 ## O que as pessoas buscaram para chegar aqui
 
+- "derramado": 5
 - "novela de dorama": 5
 - "novela de fruta": 3
 - "#historianarrada": 2
