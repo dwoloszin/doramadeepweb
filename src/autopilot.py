@@ -281,6 +281,8 @@ def _publish(*, dry: bool, now: dt.datetime | None) -> None:
             except Exception as exc:  # noqa: BLE001  (nunca trava a publicacao)
                 print(f"    playlist falhou: {exc}")
 
+    # atrasados saem AOS POUCOS: postar muitos de uma vez ajudou a bloquear a conta (dez/2026)
+    late_left = int(cfg.get("instagram.max_late_per_day", 1))
     for ep, day in sorted(dates.items(), key=lambda kv: kv[1]):
         st = publish.load_status(ep)
         pubs = st.setdefault("published", {})
@@ -292,6 +294,11 @@ def _publish(*, dry: bool, now: dt.datetime | None) -> None:
         # --- Instagram: o episodio no domingo (ou atrasado, se a execucao do dia falhou)
         if ig_on and (today > day or (today == day and after_slot)):
             todo = [k for k in ("instagram_reel", "instagram_carousel") if k not in pubs]
+            if todo and today > day:
+                if late_left <= 0:
+                    print(f"  {ep}: Instagram atrasado — fica para amanha (limite instagram.max_late_per_day)")
+                    todo = []
+                late_left -= 1
             if todo:
                 print(f"  {ep}: Instagram -> {' + '.join(todo)}")
                 if not dry and guard(ig=True):
