@@ -276,6 +276,8 @@ hashtags:
 
 instagram:
   enabled: true    # religado em 24/12/2026 (conta de volta apos a apelacao)
+  carousel: false             # 24/12: SO o video ate a conta normalizar (bloqueios 2207051). Depois: carrossel em outro horario
+  teasers: false              # idem: teasers so no YouTube por enquanto
   max_late_per_day: 1         # episodios ATRASADOS por dia (reel + carrossel); o do proprio domingo sai sempre
   pause_until: "2026-12-26"   # 24/12: bloqueio de atividade (2207051) de novo no carrossel do ep06 -> esfria 2 dias
   username: "doramamagico"   # (antiga doramadadeepweb foi bloqueada em nov/2026) publish recusa se o token for de outro perfil

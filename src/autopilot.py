@@ -293,7 +293,8 @@ def _publish(*, dry: bool, now: dt.datetime | None) -> None:
 
         # --- Instagram: o episodio no domingo (ou atrasado, se a execucao do dia falhou)
         if ig_on and (today > day or (today == day and after_slot)):
-            todo = [k for k in ("instagram_reel", "instagram_carousel") if k not in pubs]
+            kinds = ("instagram_reel", "instagram_carousel") if cfg.get("instagram.carousel", True) else ("instagram_reel",)
+            todo = [k for k in kinds if k not in pubs]
             if todo and today > day:
                 if late_left <= 0:
                     print(f"  {ep}: Instagram atrasado — fica para amanha (limite instagram.max_late_per_day)")
@@ -322,7 +323,7 @@ def _publish(*, dry: bool, now: dt.datetime | None) -> None:
         for tid, before in (sched.get("teasers") or {}).items():
             tday = day - dt.timedelta(days=int(before))
             key = f"teaser_{tid}"
-            if not ig_on or tday != today or not after_slot or key in pubs:
+            if not ig_on or not cfg.get("instagram.teasers", True) or tday != today or not after_slot or key in pubs:
                 continue
             item = _teaser_item(ep, tid)
             if not item:
