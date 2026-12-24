@@ -149,19 +149,24 @@ def _ok(r) -> None:
 def _publish(api: str, me: str, cid: str, tok: str) -> str:
     """media_publish. ATENCAO: a Meta as vezes responde erro (ex. 403/2207051) mas PUBLICA mesmo assim
     (dez/2026: 6 carrosseis repetidos do ep04). Antes de dar erro, confere se o container saiu."""
+    t0 = time.time()
     r = requests.post(f"{api}/{me}/media_publish", data={"creation_id": cid, "access_token": tok}, timeout=60)
     if r.ok:
         return r.json().get("id")
-    time.sleep(10)
-    try:
-        st = requests.get(f"{api}/{cid}", params={"fields": "status_code", "access_token": tok}, timeout=30).json()
-        if st.get("status_code") == "PUBLISHED":
-            last = requests.get(f"{api}/{me}/media", params={"fields": "id", "limit": 1, "access_token": tok},
+    # 24/12/2026: com 10 s o carrossel do ep06 ainda nao aparecia e saiu logo depois -> confere por ~2 min
+    for _ in range(8):
+        time.sleep(15)
+        try:
+            st = requests.get(f"{api}/{cid}", params={"fields": "status_code", "access_token": tok}, timeout=30).json()
+            last = requests.get(f"{api}/{me}/media", params={"fields": "id,timestamp", "limit": 1, "access_token": tok},
                                 timeout=30).json().get("data", [])
-            print("  [instagram] a Meta respondeu erro, mas o post SAIU — registrado (sem repetir)")
-            return last[0]["id"] if last else cid
-    except Exception:  # noqa: BLE001
-        pass
+            novo = bool(last) and dt.datetime.fromisoformat(
+                last[0]["timestamp"].replace("+0000", "+00:00")).timestamp() >= t0 - 30
+            if st.get("status_code") == "PUBLISHED" or novo:
+                print("  [instagram] a Meta respondeu erro, mas o post SAIU — registrado (sem repetir)")
+                return last[0]["id"] if novo else cid
+        except Exception:  # noqa: BLE001
+            continue
     _ok(r)
     return ""
 
