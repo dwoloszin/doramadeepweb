@@ -197,10 +197,15 @@
     153,
     5,
     1
+   ],
+   "2026-12-29T15:00": [
+    153,
+    5,
+    1
    ]
   },
   "analytics": {
-   "views": 152,
+   "views": 153,
    "retencao_pct": 61.5,
    "dur_media_s": 110,
    "compart": 0,
@@ -406,10 +411,15 @@
     105,
     4,
     0
+   ],
+   "2026-12-29T15:00": [
+    105,
+    4,
+    0
    ]
   },
   "analytics": {
-   "views": 104,
+   "views": 105,
    "retencao_pct": 34.46,
    "dur_media_s": 61,
    "compart": 0,
@@ -610,10 +620,15 @@
     66,
     3,
     0
+   ],
+   "2026-12-29T15:00": [
+    66,
+    3,
+    0
    ]
   },
   "analytics": {
-   "views": 65,
+   "views": 66,
    "retencao_pct": 89.18,
    "dur_media_s": 8,
    "compart": 0,
@@ -819,10 +834,15 @@
     124,
     12,
     2
+   ],
+   "2026-12-29T15:00": [
+    124,
+    12,
+    2
    ]
   },
   "analytics": {
-   "views": 123,
+   "views": 124,
    "retencao_pct": 46.24,
    "dur_media_s": 77,
    "compart": 0,
@@ -1023,10 +1043,15 @@
     40,
     2,
     0
+   ],
+   "2026-12-29T15:00": [
+    40,
+    2,
+    0
    ]
   },
   "analytics": {
-   "views": 39,
+   "views": 40,
    "retencao_pct": 74.42,
    "dur_media_s": 7,
    "compart": 0,
@@ -1227,10 +1252,15 @@
     42,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    42,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 41,
+   "views": 42,
    "retencao_pct": 93.14,
    "dur_media_s": 9,
    "compart": 0,
@@ -1431,10 +1461,15 @@
     62,
     3,
     0
+   ],
+   "2026-12-29T15:00": [
+    62,
+    3,
+    0
    ]
   },
   "analytics": {
-   "views": 61,
+   "views": 62,
    "retencao_pct": 112.25,
    "dur_media_s": 10,
    "compart": 0,
@@ -1627,10 +1662,15 @@
     37,
     2,
     1
+   ],
+   "2026-12-29T15:00": [
+    37,
+    2,
+    1
    ]
   },
   "analytics": {
-   "views": 36,
+   "views": 37,
    "retencao_pct": 147.91,
    "dur_media_s": 11,
    "compart": 0,
@@ -1813,10 +1853,15 @@
     113,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    113,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 112,
+   "views": 113,
    "retencao_pct": 138.42,
    "dur_media_s": 11,
    "compart": 0,
@@ -1989,10 +2034,15 @@
     15,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    16,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 14,
+   "views": 15,
    "retencao_pct": 150.45,
    "dur_media_s": 12,
    "compart": 0,
@@ -2164,10 +2214,15 @@
     55,
     6,
     1
+   ],
+   "2026-12-29T15:00": [
+    57,
+    6,
+    1
    ]
   },
   "analytics": {
-   "views": 54,
+   "views": 55,
    "retencao_pct": 56.86,
    "dur_media_s": 99,
    "compart": 1,
@@ -2325,10 +2380,15 @@
     47,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    47,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 46,
+   "views": 47,
    "retencao_pct": 82.7,
    "dur_media_s": 6,
    "compart": 0,
@@ -2481,10 +2541,15 @@
     16,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    16,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 15,
+   "views": 16,
    "retencao_pct": 94.59,
    "dur_media_s": 7,
    "compart": 0,
@@ -2637,10 +2702,15 @@
     75,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    75,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 74,
+   "views": 75,
    "retencao_pct": 119.12,
    "dur_media_s": 9,
    "compart": 0,
@@ -2798,10 +2868,15 @@
     10,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    12,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 9,
+   "views": 10,
    "retencao_pct": 30.86,
    "dur_media_s": 54,
    "compart": 0,
@@ -2816,11 +2891,11 @@
    ],
    [
     "YT_SEARCH",
-    158
+    161
    ],
    [
     "YT_CHANNEL",
-    129
+    158
    ],
    [
     "PLAYLIST",
@@ -2832,7 +2907,7 @@
    ],
    [
     "NOTIFICATION",
-    7
+    9
    ],
    [
     "NO_LINK_OTHER",
@@ -2921,7 +2996,7 @@
     1
    ]
   ],
-  "atualizado": "2026-12-28"
+  "atualizado": "2026-12-29"
  },
  "Nncd0JovDIM": {
   "ep": "ep06",
@@ -3064,10 +3139,15 @@
     8,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    8,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 7,
+   "views": 8,
    "retencao_pct": 60.199999999999996,
    "dur_media_s": 4,
    "compart": 0,
@@ -3205,10 +3285,15 @@
     12,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    12,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 11,
+   "views": 12,
    "retencao_pct": 65,
    "dur_media_s": 5,
    "compart": 0,
@@ -3336,10 +3421,15 @@
     6,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    6,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 5,
+   "views": 6,
    "retencao_pct": 0,
    "dur_media_s": 0,
    "compart": 0,
@@ -3467,10 +3557,15 @@
     63,
     6,
     2
+   ],
+   "2026-12-29T15:00": [
+    65,
+    6,
+    2
    ]
   },
   "analytics": {
-   "views": 60,
+   "views": 63,
    "retencao_pct": 41.76,
    "dur_media_s": 68,
    "compart": 0,
@@ -3583,7 +3678,19 @@
     2,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    2,
+    1,
+    0
    ]
+  },
+  "analytics": {
+   "views": 2,
+   "retencao_pct": 55.559999999999995,
+   "dur_media_s": 5,
+   "compart": 0,
+   "inscritos": 0
   }
  },
  "5VFdjdzvxjQ": {
@@ -3682,10 +3789,15 @@
     7,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    7,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 6,
+   "views": 7,
    "retencao_pct": 0,
    "dur_media_s": 0,
    "compart": 0,
@@ -3783,10 +3895,15 @@
     27,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    27,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 24,
+   "views": 26,
    "retencao_pct": 95.05,
    "dur_media_s": 10,
    "compart": 0,
@@ -3884,12 +4001,17 @@
     13,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    13,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 11,
-   "retencao_pct": 36.09,
-   "dur_media_s": 59,
+   "views": 13,
+   "retencao_pct": 29.34,
+   "dur_media_s": 48,
    "compart": 0,
    "inscritos": 0
   }
@@ -3966,12 +4088,17 @@
     17,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    17,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 10,
-   "retencao_pct": 170.6,
-   "dur_media_s": 18,
+   "views": 12,
+   "retencao_pct": 147.39,
+   "dur_media_s": 16,
    "compart": 0,
    "inscritos": 0
   }
@@ -4038,12 +4165,17 @@
     9,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    9,
+    1,
+    0
    ]
   },
   "analytics": {
-   "views": 6,
-   "retencao_pct": 102.84,
-   "dur_media_s": 8,
+   "views": 8,
+   "retencao_pct": 97.27,
+   "dur_media_s": 7,
    "compart": 0,
    "inscritos": 0
   }
@@ -4105,7 +4237,19 @@
     2,
     1,
     0
+   ],
+   "2026-12-29T15:00": [
+    2,
+    1,
+    0
    ]
+  },
+  "analytics": {
+   "views": 2,
+   "retencao_pct": 117.5,
+   "dur_media_s": 14,
+   "compart": 0,
+   "inscritos": 0
   }
  },
  "7v-E6v42WyA": {
@@ -4160,6 +4304,11 @@
    ],
    "2026-12-28T15:00": [
     3,
+    1,
+    0
+   ],
+   "2026-12-29T15:00": [
+    4,
     1,
     0
    ]
@@ -4510,5 +4659,23 @@
    "#shorts"
   ],
   "live_at": "2027-01-10T12:00:00-03:00"
+ },
+ "tioxU6G3xiQ": {
+  "ep": "ep11",
+  "kind": "t1",
+  "tagset": "frutas",
+  "title": "🚨 Alerta de spoiler — Ep. 11: Por que o Davi está tão nervoso? #shorts",
+  "tags": [],
+  "hashtags": [
+   "#dorama",
+   "#historianarrada",
+   "#kdrama",
+   "#novela",
+   "#novelasdasfrutas",
+   "#novelasdefrutas",
+   "#shorts",
+   "#spoiler"
+  ],
+  "live_at": "2027-01-12T12:00:00-03:00"
  }
 }
