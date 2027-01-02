@@ -1,4 +1,4 @@
-# Andamento do Dorama — 01/01/2027 15:00
+# Andamento do Dorama — 02/01/2027 15:00
 
 | Ep | Título | Roteiro | Imagens | Voz + vídeo | Aprovado | Data | Já saiu |
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@
 
 ## Voz (ElevenLabs)
 
-- Limite mensal do Dorama: 0 de 27000 usados em 01/2027 → 27000 livres
-- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 59895
+- Limite mensal do Dorama: 134 de 27000 usados em 01/2027 → 26866 livres
+- Créditos aproveitáveis nas chaves (acima da folga de 500 por chave; chaves reservadas a outro projeto não contam): 56821
 
 _Quando houver crédito, o GitHub Actions renderiza sozinho e abre uma issue “pronto para revisão”._
